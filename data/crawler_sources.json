@@ -1,0 +1,84 @@
+{
+  "currently_crawled_by_demo": [
+    {
+      "name": "資工系學士班課程與修業",
+      "url": "https://www.cs.nycu.edu.tw/education/undergraduate?locale=zh",
+      "type": "cs_requirement_index",
+      "purpose": "取得入學年度必選修科目表、課程地圖、學士班修業辦法連結"
+    },
+    {
+      "name": "114 學年度資工系必選修科目表",
+      "url": "https://csdrive.cs.nycu.edu.tw/release/e35b675e-8133-421a-a23d-a846093f0078",
+      "type": "cs_required_pdf",
+      "purpose": "取得資工最低畢業學分、基礎科學、必修、學程選修、專業選修與自由選修架構"
+    },
+    {
+      "name": "114 學年度資工系課程地圖",
+      "url": "https://csdrive.cs.nycu.edu.tw/release/b2d97f2e-7a2c-460c-ad04-f4f131868fe1",
+      "type": "cs_course_map_pdf",
+      "purpose": "取得各年級上下學期建議修課順序"
+    },
+    {
+      "name": "114 學年度資工系課程時間表公告",
+      "url": "https://www.cs.nycu.edu.tw/announcements/detail/12928",
+      "type": "cs_timetable_announcement",
+      "purpose": "取得資工系 114 上/下學期課程時間表入口與停開提醒"
+    },
+    {
+      "name": "NYCU 課程時間表查詢",
+      "url": "https://timetable.nycu.edu.tw/",
+      "type": "official_timetable",
+      "purpose": "正式查詢該學期教授、教室與上課時間；此站為動態系統，需另外解析查詢 API 或匯出資料"
+    }
+  ],
+  "review_sources_for_future": [
+    {
+      "name": "NYCU 資工課程心得搜尋",
+      "url": "https://www.google.com/search?q=NYCU+%E8%B3%87%E5%B7%A5+%E8%AA%B2%E7%A8%8B+%E5%BF%83%E5%BE%97",
+      "type": "review_search",
+      "purpose": "搜尋公開心得文章，整理甜度、涼度、考試量、作業量與是否需要分組"
+    },
+    {
+      "name": "Dcard 交大資工課程心得搜尋",
+      "url": "https://www.google.com/search?q=site%3Adcard.tw%2Ff%2Fnctu+%E4%BA%A4%E5%A4%A7+%E8%B3%87%E5%B7%A5+%E8%AA%B2%E7%A8%8B+%E5%BF%83%E5%BE%97+%E6%95%99%E6%8E%88",
+      "type": "review_search",
+      "purpose": "用搜尋引擎鎖定 Dcard 交通大學板，找同課名不同教授的修課比較"
+    },
+    {
+      "name": "OPT 歐趴糖教授課程評價搜尋",
+      "url": "https://www.google.com/search?q=site%3A1111opt.com.tw%2Fshare+%E9%99%BD%E6%98%8E%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8+%E8%B3%87%E5%B7%A5+%E8%AA%B2%E7%A8%8B%E8%A9%95%E5%83%B9",
+      "type": "review_search",
+      "purpose": "搜尋歐趴糖課程評價頁，將心得綁定到課名與教授"
+    },
+    {
+      "name": "HackMD NYCU 課程心得搜尋",
+      "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E8%AA%B2%E7%A8%8B%E5%BF%83%E5%BE%97+%E8%B3%87%E5%B7%A5",
+      "type": "review_search",
+      "purpose": "HackMD 常見學長姐修課整理；正式版應只擷取公開文章摘要與連結"
+    },
+    {
+      "name": "交大資工 113-1 大一上修課心得",
+      "url": "https://hackmd.io/%40NDDo9vx7SL2pVUiW-qZllQ/nycucs_113_1",
+      "type": "review_article",
+      "purpose": "示範擷取資工大一課程心得、作業與考試描述"
+    },
+    {
+      "name": "113-2 交大資工大一下修課心得",
+      "url": "https://hackmd.io/%40peajiangzhi/HJfnJbFQWl",
+      "type": "review_article",
+      "purpose": "示範擷取資工大一下課程心得、甜涼硬描述與教師資訊"
+    },
+    {
+      "name": "交大資工修課心得整理",
+      "url": "https://hackmd.io/ODtnHJl8Rry-bzy7aqZLyQ",
+      "type": "review_article",
+      "purpose": "示範擷取課程計分、Homework、Midterm、Final Exam 等負擔資訊"
+    },
+    {
+      "name": "課程綱要關鍵字搜尋",
+      "url": "https://www.google.com/search?q=NYCU+%E8%AA%B2%E7%A8%8B%E7%B6%B1%E8%A6%81+%E8%B3%87%E5%B7%A5+exam+homework+group",
+      "type": "syllabus_search",
+      "purpose": "找不到心得時，改以課程綱要內容判斷考試、作業、專題與分組負擔"
+    }
+  ]
+}

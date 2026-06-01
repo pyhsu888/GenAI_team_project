@@ -1,0 +1,66 @@
+[
+  {
+    "course_name": "計算機概論與程式設計",
+    "teacher": "黃敬群",
+    "recommendation": "推薦",
+    "sweetness": 4,
+    "coolness": 3,
+    "difficulty": 3,
+    "workload": 3,
+    "summary": "多篇公開心得提到課程扎實、作業循序漸進、考試不算刁鑽，英授但重要處會補中文說明。",
+    "sources": [
+      {
+        "name": "交大資工 修課心得 - HackMD",
+        "url": "https://hackmd.io/cnyqrwWnRsWPZNnZ4IIWAg"
+      },
+      {
+        "name": "交大資工修課心得：計算機概論與程式設計 - 黃敬群",
+        "url": "https://blog.jayinnn.dev/posts/110-fall-intro-to-computer/"
+      },
+      {
+        "name": "111-1 交大資工修課心得",
+        "url": "https://sean20405.github.io/posts/nycu-111-1-course-review/"
+      }
+    ]
+  },
+  {
+    "course_name": "演算法概論",
+    "teacher": "施仁忠",
+    "recommendation": "偏甜涼",
+    "sweetness": 4,
+    "coolness": 4,
+    "difficulty": 3,
+    "workload": 2,
+    "summary": "Dcard 與歐趴糖都有點名施仁忠演算法心得，常見評語偏甜涼，但也有人提醒可能學習深度較看個人需求。",
+    "sources": [
+      {
+        "name": "問 演算法概論 - Dcard",
+        "url": "https://www.dcard.tw/f/nctu/p/236312973"
+      },
+      {
+        "name": "國立陽明交通大學 演算法概論 施仁忠 - OPT 歐趴糖",
+        "url": "https://www.1111opt.com.tw/share/20415397"
+      },
+      {
+        "name": "[心得] 施仁忠 演算法概論 - PTT NCTU-Teacher",
+        "url": "https://www.ptt.cc/bbs/NCTU-Teacher/M.1515499232.A.833.html"
+      }
+    ]
+  },
+  {
+    "course_name": "演算法概論",
+    "teacher": "吳育松",
+    "recommendation": "待比較",
+    "sweetness": 3,
+    "coolness": 2,
+    "difficulty": 4,
+    "workload": 4,
+    "summary": "Dcard 討論中有人特別詢問吳育松與施仁忠的差異，代表應以教授分開比較，不能只看課名。",
+    "sources": [
+      {
+        "name": "問 演算法概論 - Dcard",
+        "url": "https://www.dcard.tw/f/nctu/p/236312973"
+      }
+    ]
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "program": "資訊工程學系",
+  "official_sources": [
+    "https://www.cs.nycu.edu.tw/education/undergraduate?locale=zh",
+    "https://csdrive.cs.nycu.edu.tw/release/e35b675e-8133-421a-a23d-a846093f0078",
+    "https://csdrive.cs.nycu.edu.tw/release/b2d97f2e-7a2c-460c-ad04-f4f131868fe1",
+    "https://timetable.nycu.edu.tw/"
+  ],
+  "common": {
+    "graduation_total": 128,
+    "basic_science": 14,
+    "major_required": 31,
+    "program_elective": 12,
+    "professional_elective": 30,
+    "free_elective": 17,
+    "general_total": 18,
+    "general_domain": 8,
+    "general_basic": 6,
+    "english": 4,
+    "foreign_or_extra_english": 2,
+    "pe_semesters": 2,
+    "notes": [
+      "資工系 114 學年度必選修科目表列出最低畢業學分 128 學分。",
+      "基礎科學 14 學分、必修 31 學分、學程選修 12 學分、專業選修 30 學分、自由選修 17 學分。",
+      "通識、英文、外文與體育依作業需求建模；正式規則仍須以教務處、通識中心與入學年度課規為準。",
+      "資工系學士班修業辦法另規定畢業前須通過 1 門本系開授或認可之英文授課專業課程。"
+    ]
+  },
+  "required_by_grade": {
+    "1": ["計算機概論與程式設計", "微積分(一)", "微積分(二)", "線性代數", "資料結構與物件導向程式設計", "離散數學"],
+    "2": ["演算法概論", "數位電路設計", "機率", "計算機組織"],
+    "3": ["作業系統概論", "資訊工程研討"],
+    "4": ["資訊工程專題(一)", "資訊工程專題(二)"]
+  },
+  "semester_plan": {
+    "1-1": ["計算機概論與程式設計", "微積分(一)", "線性代數"],
+    "1-2": ["資料結構與物件導向程式設計", "離散數學", "微積分(二)"],
+    "2-1": ["演算法概論", "數位電路設計"],
+    "2-2": ["機率", "計算機組織"],
+    "3-1": ["人工智慧概論", "資料庫系統概論"],
+    "3-2": ["機器學習概論", "計算機網路概論"],
+    "4-1": ["作業系統概論", "資訊工程專題(一)"],
+    "4-2": ["資訊工程專題(二)"]
+  },
+  "review_policy": [
+    {
+      "title": "心得優先",
+      "description": "同一門課先查公開修課心得、學長姐文章與課程討論，擷取甜度、涼度、難度、考試量、作業量與是否分組。"
+    },
+    {
+      "title": "課綱輔助",
+      "description": "如果找不到心得，就讀課程綱要中的 grading、assessment、homework、exam、project、group 等關鍵字來估計負擔。"
+    },
+    {
+      "title": "缺資料仍可推薦",
+      "description": "沒有心得也沒有課綱時，仍可依課程類型、必修優先度與學分需求推薦，但卡片會標註未找到課綱或信心較低。"
+    }
+  ]
+}
