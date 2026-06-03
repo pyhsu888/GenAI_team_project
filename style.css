@@ -522,3 +522,14 @@ textarea {
     padding: 6px;
   }
 }
+
+.ai-explanation {
+  line-height: 1.7;
+  color: var(--ink);
+  white-space: pre-wrap;
+  background: linear-gradient(135deg, #f0fafb 0%, #e8f4f6 100%);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 8px 8px 0;
+  padding: 16px 20px;
+  font-size: 0.95rem;
+}

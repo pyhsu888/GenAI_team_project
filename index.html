@@ -112,12 +112,17 @@
           </fieldset>
 
           <label>
+            Gemini API Key
+            <input id="geminiApiKey" type="password" placeholder="貼上 Google AI Studio API Key（選填）">
+          </label>
+
+          <label>
             想對 AI 說的話
             <textarea id="naturalPrompt" rows="4" placeholder="例如：我是大二上，想修 18 學分，避開週五下午，想甜一點但保留一門硬課。"></textarea>
           </label>
 
           <div class="actions">
-            <button id="parsePrompt" type="button">解析偏好</button>
+            <button id="parsePrompt" type="button">AI 解析偏好</button>
             <button id="generate" type="button">產生課表</button>
           </div>
         </aside>
@@ -133,6 +138,14 @@
 
           <div class="stats" id="stats"></div>
 
+          <section class="section-block" id="aiExplanationSection" style="display:none">
+            <div class="section-heading">
+              <h2>AI 課表說明</h2>
+              <span id="aiExplanationStatus">Gemini 分析中…</span>
+            </div>
+            <div id="aiExplanation" class="ai-explanation"></div>
+          </section>
+
           <section class="section-block">
             <div class="section-heading">
               <h2>推薦課程</h2>
@@ -147,14 +160,6 @@
               <span>衝堂自動排除</span>
             </div>
             <div id="scheduleGrid" class="schedule-grid"></div>
-          </section>
-
-          <section class="section-block">
-            <div class="section-heading">
-              <h2>畢業檢查</h2>
-              <span>114 課規摘要</span>
-            </div>
-            <div id="requirementCheck" class="check-list"></div>
           </section>
 
           <section class="section-block">

@@ -72,8 +72,46 @@ function initControls() {
   document.querySelector("#generate").addEventListener("click", generateSchedule);
 }
 
-function parseNaturalPrompt() {
-  const text = document.querySelector("#naturalPrompt").value;
+async function callGemini(prompt) {
+  const apiKey = document.querySelector("#geminiApiKey").value.trim();
+  if (!apiKey) return null;
+  const res = await fetch(
+    `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${apiKey}`,
+    {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        contents: [{ parts: [{ text: prompt }] }],
+        generationConfig: { temperature: 0.3 }
+      })
+    }
+  );
+  if (!res.ok) {
+    const err = await res.json().catch(() => ({}));
+    throw new Error(err?.error?.message || `HTTP ${res.status}`);
+  }
+  const data = await res.json();
+  return data.candidates?.[0]?.content?.parts?.[0]?.text || null;
+}
+
+function applyParsedPreferences(parsed) {
+  if (parsed.grade) document.querySelector("#grade").value = String(parsed.grade);
+  if (parsed.semester) document.querySelector("#semester").value = String(parsed.semester);
+  if (parsed.targetCredits) document.querySelector("#targetCredits").value = String(parsed.targetCredits);
+  if (parsed.preference && ["sweet", "cool", "hard", "balanced"].includes(parsed.preference)) {
+    preference = parsed.preference;
+    document.querySelectorAll("[data-preference]").forEach((button) => {
+      button.classList.toggle("active", button.dataset.preference === preference);
+    });
+  }
+  if (parsed.avoidExamHeavy) document.querySelector("#avoidExamHeavy").checked = true;
+  if (parsed.avoidHomeworkHeavy) document.querySelector("#avoidHomeworkHeavy").checked = true;
+  if (parsed.avoidGroupWork) document.querySelector("#avoidGroupWork").checked = true;
+  if (parsed.requireEvidence) document.querySelector("#requireSyllabus").checked = true;
+  if (Array.isArray(parsed.avoidTimes)) parsed.avoidTimes.forEach((slot) => markAvoid(slot));
+}
+
+function parseWithRegex(text) {
   const target = text.match(/(\d{1,2})\s*學分/);
   if (target) document.querySelector("#targetCredits").value = target[1];
 
@@ -111,8 +149,99 @@ function parseNaturalPrompt() {
   if (text.includes("下午") && text.includes("避開")) {
     days.forEach((day) => [5, 6, 7, 8, 9].forEach((period) => markAvoid(`${day}-${period}`)));
   }
+}
 
+async function parseNaturalPrompt() {
+  const text = document.querySelector("#naturalPrompt").value.trim();
+  if (!text) return;
+
+  const btn = document.querySelector("#parsePrompt");
+  btn.disabled = true;
+  btn.textContent = "解析中…";
+
+  try {
+    const apiKey = document.querySelector("#geminiApiKey").value.trim();
+    if (apiKey) {
+      const prompt = `從以下排課需求文字提取偏好，回傳純 JSON（不要 markdown code block），格式如下：
+{
+  "grade": 年級數字(1-4),
+  "semester": "1"（上）或"2"（下）,
+  "targetCredits": 目標學分數字,
+  "preference": "sweet"甜/"cool"涼/"hard"硬/"balanced"平衡,
+  "avoidExamHeavy": true/false,
+  "avoidHomeworkHeavy": true/false,
+  "avoidGroupWork": true/false,
+  "requireEvidence": true/false,
+  "avoidTimes": ["Mon-1","Fri-5",...] 避開的時段陣列，下午節次為5-9
+}
+未提到的欄位請不要包含在回傳 JSON 裡。
+
+排課需求：「${text}」`;
+      const raw = await callGemini(prompt);
+      if (raw) {
+        const jsonText = raw.replace(/```json\s*/gi, "").replace(/```\s*/g, "").trim();
+        const parsed = JSON.parse(jsonText);
+        applyParsedPreferences(parsed);
+        btn.textContent = "AI 解析偏好";
+        btn.disabled = false;
+        generateSchedule();
+        return;
+      }
+    }
+  } catch (err) {
+    console.warn("Gemini 解析失敗，改用關鍵字比對：", err.message);
+  }
+
+  parseWithRegex(text);
+  btn.textContent = "AI 解析偏好";
+  btn.disabled = false;
   generateSchedule();
+}
+
+async function generateAIExplanation(selected, context) {
+  const section = document.querySelector("#aiExplanationSection");
+  const statusEl = document.querySelector("#aiExplanationStatus");
+  const contentEl = document.querySelector("#aiExplanation");
+
+  const apiKey = document.querySelector("#geminiApiKey").value.trim();
+  if (!apiKey || !selected.length) {
+    section.style.display = "none";
+    return;
+  }
+
+  section.style.display = "";
+  statusEl.textContent = "Gemini 分析中…";
+  contentEl.textContent = "";
+
+  const semesterLabel = context.semester === "1" ? "上學期" : "下學期";
+  const courseList = selected.map((c) => {
+    const merged = mergeCourseWithProfessorReview(c);
+    return `- ${merged.name}（${merged.teacher}，${merged.credits} 學分，甜度 ${merged.sweetness}/難度 ${merged.difficulty}）`;
+  }).join("\n");
+
+  const prompt = `你是 NYCU 資工系排課助理。以下是為一名大 ${context.grade} 年級、${semesterLabel}的學生推薦的課表：
+
+${courseList}
+
+請用繁體中文，以 2-3 段簡短說明：
+1. 這份課表的整體特色與學習重點
+2. 值得注意的課程搭配或建議
+3. 一句話總結修課心態
+
+請直接說明，不要加標題或 markdown 符號。`;
+
+  try {
+    const result = await callGemini(prompt);
+    if (result) {
+      contentEl.textContent = result.trim();
+      statusEl.textContent = "由 Gemini 生成";
+    } else {
+      section.style.display = "none";
+    }
+  } catch (err) {
+    statusEl.textContent = `Gemini 錯誤：${err.message}`;
+    contentEl.textContent = "";
+  }
 }
 
 function markAvoid(id) {
@@ -252,7 +381,9 @@ function generateSchedule() {
     if (totalCredits < targetCredits) tryAdd(course, selected, occupied);
   });
 
-  render(selected, englishMode, targetCredits, { academicYear, semester, grade });
+  const ctx = { academicYear, semester, grade };
+  render(selected, englishMode, targetCredits, ctx);
+  generateAIExplanation(selected, ctx);
 }
 
 function tryAdd(course, selected, occupied) {
@@ -331,7 +462,6 @@ function render(selected, englishMode, targetCredits, context) {
   document.querySelector("#courseCount").textContent = `${selected.length} 門`;
   document.querySelector("#recommendations").innerHTML = selected.map(courseCard).join("");
   renderSchedule(selected);
-  renderRequirements(selected, creditedEnglish, context);
   renderReviewPolicy();
 }
 
@@ -437,33 +567,6 @@ function renderSchedule(selected) {
   document.querySelector("#scheduleGrid").innerHTML = rows.join("");
 }
 
-function renderRequirements(selected, creditedEnglish, context) {
-  const total = selected.reduce((sum, course) => sum + course.credits, creditedEnglish);
-  const basicScience = sumCredits(selected, (course) => course.category === "basic_science");
-  const majorRequired = sumCredits(selected, (course) => course.category === "major_required");
-  const programElective = sumCredits(selected, (course) => course.category === "program_elective");
-  const english = sumCredits(selected, (course) => course.category === "english") + creditedEnglish;
-  const pe = selected.filter((course) => course.category === "pe").length;
-  const planned = requirements.semester_plan[`${context.grade}-${context.semester}`] || [];
-  const plannedDone = planned.filter((name) => selected.some((course) => course.name === name)).length;
-
-  const checks = [
-    ["本學期課程地圖", `${plannedDone}/${planned.length || 0}`, planned.length === 0 || plannedDone === planned.length],
-    ["本次資工必修", `${majorRequired} 學分`, majorRequired > 0],
-    ["本次基礎科學", `${basicScience} 學分`, basicScience > 0 || context.grade > 2],
-    ["本次學程選修", `${programElective} 學分`, programElective > 0 || context.grade < 3],
-    ["英文累計示範", `${english}/${requirements.common.english}`, english >= requirements.common.english || context.grade === 1],
-    ["大一體育", `${pe} 門`, context.grade !== 1 || pe > 0],
-    ["畢業總學分目標", `${total}/${requirements.common.graduation_total}`, total >= requirements.common.graduation_total]
-  ];
-
-  document.querySelector("#requirementCheck").innerHTML = checks.map(([label, value, ok]) => `
-    <div class="check-item ${ok ? "ok" : ""}">
-      <strong>${label}</strong>
-      <span>${value}</span>
-    </div>
-  `).join("");
-}
 
 function renderReviewPolicy() {
   const policies = requirements.review_policy || [];
@@ -475,9 +578,6 @@ function renderReviewPolicy() {
   `).join("");
 }
 
-function sumCredits(list, predicate) {
-  return list.filter(predicate).reduce((sum, course) => sum + course.credits, 0);
-}
 
 function formatTime(slot) {
   const [day, period] = slot.split("-");
