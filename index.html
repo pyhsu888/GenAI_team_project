@@ -9,121 +9,25 @@
   <body>
     <main class="app-shell">
       <section class="workspace">
-        <aside class="control-panel" aria-label="排課條件">
+        <aside class="control-panel chat-panel" aria-label="AI 排課對話">
           <div class="brand">
             <div class="brand-mark">AI</div>
             <div>
-              <h1>NYCU 資工 AI 排課助理</h1>
-              <p>依年級、學期、資工課規與甜涼硬偏好推薦</p>
+              <h1>NYCU AI 排課助理</h1>
+              <p>用對話告訴我你的需求</p>
             </div>
           </div>
 
-          <div class="field-grid">
-            <label>
-              入學年度
-              <select id="admissionYear">
-                <option value="114">114</option>
-                <option value="113">113</option>
-                <option value="112">112</option>
-              </select>
-            </label>
-            <label>
-              排課學年
-              <select id="academicYear">
-                <option value="114">114</option>
-              </select>
-            </label>
-          </div>
-
-          <div class="field-grid">
-            <label>
-              學期
-              <select id="semester">
-                <option value="1">上學期</option>
-                <option value="2">下學期</option>
-              </select>
-            </label>
-            <label>
-              年級
-              <select id="grade">
-                <option value="1">一年級</option>
-                <option value="2">二年級</option>
-                <option value="3">三年級</option>
-                <option value="4">四年級</option>
-              </select>
-            </label>
-          </div>
-
-          <div class="field-grid">
-            <label>
-              目標學分
-              <input id="targetCredits" type="number" min="6" max="30" value="18">
-            </label>
-            <label>
-              偏好校區
-              <select id="campus">
-                <option value="any">不限</option>
-                <option value="光復">光復</option>
-                <option value="陽明">陽明</option>
-              </select>
-            </label>
-          </div>
-
-          <fieldset>
-            <legend>課程口味</legend>
-            <div class="segmented" role="group" aria-label="課程口味">
-              <button class="active" data-preference="balanced" type="button">平衡</button>
-              <button data-preference="sweet" type="button">甜</button>
-              <button data-preference="cool" type="button">涼</button>
-              <button data-preference="hard" type="button">硬</button>
-            </div>
-          </fieldset>
-
-          <fieldset>
-            <legend>負擔偏好</legend>
-            <label class="radio-row"><input id="avoidExamHeavy" type="checkbox"> 少考試</label>
-            <label class="radio-row"><input id="avoidHomeworkHeavy" type="checkbox"> 少作業</label>
-            <label class="radio-row"><input id="avoidGroupWork" type="checkbox"> 不想分組</label>
-            <label class="radio-row"><input id="requireSyllabus" type="checkbox"> 只看有課綱或心得的課</label>
-          </fieldset>
-
-          <fieldset>
-            <legend>避開時段</legend>
-            <div id="avoidTimes" class="time-picker"></div>
-          </fieldset>
-
-          <fieldset>
-            <legend>英文狀態</legend>
-            <label class="radio-row"><input name="englishMode" type="radio" value="normal" checked> 一年級修大一英文</label>
-            <label class="radio-row"><input name="englishMode" type="radio" value="credited"> 英文抵修，直接給 4 學分</label>
-            <label class="radio-row"><input name="englishMode" type="radio" value="exempt"> 英文免修，改修外文</label>
-          </fieldset>
-
-          <fieldset>
-            <legend>體育偏好</legend>
-            <label>
-              <select id="pePreference">
-                <option value="any">不限</option>
-                <option value="羽球">羽球</option>
-                <option value="籃球">籃球</option>
-                <option value="室內">室內</option>
-              </select>
-            </label>
-          </fieldset>
-
-          <label>
+          <label class="api-key-label">
             Gemini API Key
-            <input id="geminiApiKey" type="password" placeholder="貼上 Google AI Studio API Key（選填）">
+            <input id="geminiApiKey" type="password" placeholder="貼上 Google AI Studio API Key">
           </label>
 
-          <label>
-            想對 AI 說的話
-            <textarea id="naturalPrompt" rows="4" placeholder="例如：我是大二上，想修 18 學分，避開週五下午，想甜一點但保留一門硬課。"></textarea>
-          </label>
+          <div class="chat-history" id="chatHistory" aria-live="polite"></div>
 
-          <div class="actions">
-            <button id="parsePrompt" type="button">AI 解析偏好</button>
-            <button id="generate" type="button">產生課表</button>
+          <div class="chat-input-area">
+            <textarea id="chatInput" rows="3" placeholder="例如：我是大二上，想修 18 學分，避開週五下午，想甜一點…"></textarea>
+            <button id="chatSend" type="button">送出</button>
           </div>
         </aside>
 
@@ -131,7 +35,7 @@
           <div class="hero">
             <img src="assets/scheduler-hero.png" alt="AI 排課系統示意圖">
             <div class="hero-copy">
-              <h2>把資工課規、開課學期和學長姐心得一起排進課表</h2>
+              <h2>把你的課規、開課學期和學長姐心得一起排進課表</h2>
               <p id="summaryLine">設定年級與學期後，系統會推薦一組不衝堂且接近目標學分的課表。</p>
             </div>
           </div>

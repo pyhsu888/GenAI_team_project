@@ -1,0 +1,1703 @@
+[
+  {
+    "id": "cs115-515614-CSCS10035",
+    "name": "AI 導入軟體專案流程概論",
+    "department": "資訊工程學系",
+    "category": "major_required",
+    "credits": 3,
+    "teacher": "王邦任、顏羽君",
+    "time": [
+      "Mon-3",
+      "Mon-4"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 1,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "選修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSCS10035",
+    "cos_code": "CSCS10035",
+    "cos_ename": "Introduction to AI-in-the-Loop in Software Project Cycle",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=515614&lang=zh-tw"
+  },
+  {
+    "id": "cs115-535522-CSIC30181",
+    "name": "RISC-V人工智慧運算架構與系統 (ㄧ)",
+    "department": "資訊工程學系",
+    "category": "program_elective",
+    "credits": 2,
+    "teacher": "陳添福、林偉棻",
+    "time": [
+      "Mon-5",
+      "Mon-6"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 3,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "選修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSIC30181",
+    "cos_code": "CSIC30181",
+    "cos_ename": "RISCV AI Computing Architecture and System I",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=535522&lang=zh-tw"
+  },
+  {
+    "id": "cs115-535504-CSIC30015",
+    "name": "作業系統",
+    "department": "資訊工程學系",
+    "category": "major_required",
+    "credits": 3,
+    "teacher": "吳俊峯",
+    "time": [
+      "Wed-3",
+      "Wed-4"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 3,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "選修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSIC30015",
+    "cos_code": "CSIC30015",
+    "cos_ename": "Operating System",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=535504&lang=zh-tw"
+  },
+  {
+    "id": "cs115-515512-CSCS10001",
+    "name": "作業系統概論",
+    "department": "資訊工程學系",
+    "category": "major_required",
+    "credits": 3,
+    "teacher": "陳碩漢",
+    "time": [
+      "Wed-3",
+      "Wed-4"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 1,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "必修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSCS10001",
+    "cos_code": "CSCS10001",
+    "cos_ename": "Introduction to Operating Systems",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=515512&lang=zh-tw"
+  },
+  {
+    "id": "cs115-515513-CSCS10001",
+    "name": "作業系統概論",
+    "department": "資訊工程學系",
+    "category": "major_required",
+    "credits": 3,
+    "teacher": "吳育松",
+    "time": [
+      "Wed-3",
+      "Wed-4"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 1,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "必修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSCS10001",
+    "cos_code": "CSCS10001",
+    "cos_ename": "Introduction to Operating Systems",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=515513&lang=zh-tw"
+  },
+  {
+    "id": "cs115-515514-CSCS10001",
+    "name": "作業系統概論",
+    "department": "資訊工程學系",
+    "category": "major_required",
+    "credits": 3,
+    "teacher": "張立平",
+    "time": [
+      "Wed-3",
+      "Wed-4"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 1,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "必修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSCS10001",
+    "cos_code": "CSCS10001",
+    "cos_ename": "Introduction to Operating Systems",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=515514&lang=zh-tw"
+  },
+  {
+    "id": "cs115-535514-CSIC30033",
+    "name": "圖形理論",
+    "department": "資訊工程學系",
+    "category": "program_elective",
+    "credits": 3,
+    "teacher": "林政寬",
+    "time": [
+      "Tue-3",
+      "Tue-4"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 3,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "選修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSIC30033",
+    "cos_code": "CSIC30033",
+    "cos_ename": "Graph Theory",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=535514&lang=zh-tw"
+  },
+  {
+    "id": "cs115-515611-CSCS20012",
+    "name": "多媒體與人機互動總整與實作",
+    "department": "資訊工程學系",
+    "category": "major_required",
+    "credits": 3,
+    "teacher": "顏羽君、張永儒",
+    "time": [
+      "Tue-5",
+      "Tue-6"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 2,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "選修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSCS20012",
+    "cos_code": "CSCS20012",
+    "cos_ename": "Multimedia and Human Computer Interaction Capstone",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=515611&lang=zh-tw"
+  },
+  {
+    "id": "cs115-535502-CSIC30194",
+    "name": "實體人工智慧",
+    "department": "資訊工程學系",
+    "category": "program_elective",
+    "credits": 3,
+    "teacher": "陳奕廷",
+    "time": [
+      "Tue-5",
+      "Tue-6",
+      "Tue-7"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 3,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "選修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSIC30194",
+    "cos_code": "CSIC30194",
+    "cos_ename": "Physical AI",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=535502&lang=zh-tw"
+  },
+  {
+    "id": "cs115-535512-CSIC30045",
+    "name": "平行程式設計",
+    "department": "資訊工程學系",
+    "category": "major_required",
+    "credits": 3,
+    "teacher": "游逸平",
+    "time": [
+      "Thu-2",
+      "Thu-3",
+      "Thu-4"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 3,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "選修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSIC30045",
+    "cos_code": "CSIC30045",
+    "cos_ename": "Parallel Programming",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=535512&lang=zh-tw"
+  },
+  {
+    "id": "cs115-535517-CSIC30191",
+    "name": "影像與視訊生成",
+    "department": "資訊工程學系",
+    "category": "program_elective",
+    "credits": 3,
+    "teacher": "劉育綸",
+    "time": [
+      "Thu-5",
+      "Thu-6"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 3,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "選修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSIC30191",
+    "cos_code": "CSIC30191",
+    "cos_ename": "Image and Video Generations",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=535517&lang=zh-tw"
+  },
+  {
+    "id": "cs115-515612-CSCS20019",
+    "name": "微處理機系統原理與實作",
+    "department": "資訊工程學系",
+    "category": "major_required",
+    "credits": 3,
+    "teacher": "蔡淳仁",
+    "time": [
+      "Tue-7",
+      "Fri-3",
+      "Fri-4"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 2,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "選修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSCS20019",
+    "cos_code": "CSCS20019",
+    "cos_ename": "Microprocessor Systems: Principles andImplementation",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=515612&lang=zh-tw"
+  },
+  {
+    "id": "cs115-535519-CSIC30211",
+    "name": "敏捷軟體工程：產品探索、開發流程與測試實務",
+    "department": "資訊工程學系",
+    "category": "program_elective",
+    "credits": 3,
+    "teacher": "曾建超、柯仁傑",
+    "time": [
+      "Fri-2",
+      "Fri-3",
+      "Fri-4"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 3,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "選修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSIC30211",
+    "cos_code": "CSIC30211",
+    "cos_ename": "Agile Software Engineering: Product Discovery, Development Process, and Testing Practices",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=535519&lang=zh-tw"
+  },
+  {
+    "id": "cs115-515613-CSCS10006",
+    "name": "數位電路實驗",
+    "department": "資訊工程學系",
+    "category": "major_required",
+    "credits": 3,
+    "teacher": "范倫達",
+    "time": [
+      "Fri-3",
+      "Fri-4"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 1,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "選修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSCS10006",
+    "cos_code": "CSCS10006",
+    "cos_ename": "Digital Circuit Lab.",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=515613&lang=zh-tw"
+  },
+  {
+    "id": "cs115-515518-CSCS20024",
+    "name": "機器學習概論",
+    "department": "資訊工程學系",
+    "category": "major_required",
+    "credits": 3,
+    "teacher": "林彥宇",
+    "time": [
+      "Tue-5",
+      "Tue-6",
+      "Tue-7"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 2,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "選修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSCS20024",
+    "cos_code": "CSCS20024",
+    "cos_ename": "Introduction to Machine Learning",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=515518&lang=zh-tw"
+  },
+  {
+    "id": "cs115-515519-CSCS20024",
+    "name": "機器學習概論",
+    "department": "資訊工程學系",
+    "category": "major_required",
+    "credits": 3,
+    "teacher": "陳昱芝",
+    "time": [
+      "Tue-5",
+      "Tue-6",
+      "Tue-7"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 2,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "必修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSCS20024",
+    "cos_code": "CSCS20024",
+    "cos_ename": "Introduction to Machine Learning",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=515519&lang=zh-tw"
+  },
+  {
+    "id": "cs115-131106-MDBS30020",
+    "name": "機器學習概論與實作",
+    "department": "資訊工程學系",
+    "category": "program_elective",
+    "credits": 3,
+    "teacher": "陳麗芬、郭文瑞",
+    "time": [
+      "Thu-7",
+      "Thu-8",
+      "Thu-9"
+    ],
+    "campus": "陽明",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 3,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "選修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，MDBS30020",
+    "cos_code": "MDBS30020",
+    "cos_ename": "Introduction to Machine Learning and Practice",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=131106&lang=zh-tw"
+  },
+  {
+    "id": "cs115-515510-CSCS10007",
+    "name": "機率",
+    "department": "資訊工程學系",
+    "category": "major_required",
+    "credits": 3,
+    "teacher": "曾意儒",
+    "time": [
+      "Wed-3",
+      "Wed-4"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 1,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "必修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSCS10007",
+    "cos_code": "CSCS10007",
+    "cos_ename": "Probability ",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=515510&lang=zh-tw"
+  },
+  {
+    "id": "cs115-515511-CSCS10007",
+    "name": "機率",
+    "department": "資訊工程學系",
+    "category": "major_required",
+    "credits": 3,
+    "teacher": "陳穎平",
+    "time": [
+      "Wed-3",
+      "Wed-4"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 1,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "必修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSCS10007",
+    "cos_code": "CSCS10007",
+    "cos_ename": "Probability ",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=515511&lang=zh-tw"
+  },
+  {
+    "id": "cs115-515520-CSCS10008",
+    "name": "正規語言概論",
+    "department": "資訊工程學系",
+    "category": "major_required",
+    "credits": 3,
+    "teacher": "楊武",
+    "time": [
+      "Mon-3",
+      "Fri-5",
+      "Fri-6"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 1,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "選修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSCS10008",
+    "cos_code": "CSCS10008",
+    "cos_ename": "Introduction to Formal Language",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=515520&lang=zh-tw"
+  },
+  {
+    "id": "cs115-515505-CSCS10009",
+    "name": "演算法概論",
+    "department": "資訊工程學系",
+    "category": "major_required",
+    "credits": 3,
+    "teacher": "施仁忠",
+    "time": [
+      "Tue-3",
+      "Tue-4",
+      "Thu-7"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 1,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "必修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSCS10009",
+    "cos_code": "CSCS10009",
+    "cos_ename": "Introduction to Algorithms",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=515505&lang=zh-tw"
+  },
+  {
+    "id": "cs115-515506-CSCS10009",
+    "name": "演算法概論",
+    "department": "資訊工程學系",
+    "category": "major_required",
+    "credits": 3,
+    "teacher": "荊宇泰",
+    "time": [
+      "Tue-3",
+      "Tue-4",
+      "Thu-7"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 1,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "必修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSCS10009",
+    "cos_code": "CSCS10009",
+    "cos_ename": "Introduction to Algorithms",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=515506&lang=zh-tw"
+  },
+  {
+    "id": "cs115-515507-CSCS10009",
+    "name": "演算法概論",
+    "department": "資訊工程學系",
+    "category": "major_required",
+    "credits": 3,
+    "teacher": "高孟駿",
+    "time": [
+      "Tue-3",
+      "Tue-4",
+      "Thu-7"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 1,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "必修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSCS10009",
+    "cos_code": "CSCS10009",
+    "cos_ename": "Introduction to Algorithms",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=515507&lang=zh-tw"
+  },
+  {
+    "id": "cs115-515607-CSCS00003",
+    "name": "生涯規劃及導師時間",
+    "department": "資訊工程學系",
+    "category": "major_required",
+    "credits": 0,
+    "teacher": "陳添福",
+    "time": [
+      "Wed-7",
+      "Wed-8"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 1,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "必修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSCS00003",
+    "cos_code": "CSCS00003",
+    "cos_ename": "Career Planning and Mentor of Hours",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=515607&lang=zh-tw"
+  },
+  {
+    "id": "cs115-535602-CSIC30093",
+    "name": "網路安全",
+    "department": "資訊工程學系",
+    "category": "program_elective",
+    "credits": 3,
+    "teacher": "謝續平",
+    "time": [
+      "Tue-3",
+      "Tue-4"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 3,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "選修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSIC30093",
+    "cos_code": "CSIC30093",
+    "cos_ename": "Network Security",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=535602&lang=zh-tw"
+  },
+  {
+    "id": "cs115-515516-CSCS10010",
+    "name": "網路程式設計概論",
+    "department": "資訊工程學系",
+    "category": "major_required",
+    "credits": 3,
+    "teacher": "嚴力行",
+    "time": [
+      "Thu-3",
+      "Thu-4"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 1,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "選修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSCS10010",
+    "cos_code": "CSCS10010",
+    "cos_ename": "Intro. to Network Programming",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=515516&lang=zh-tw"
+  },
+  {
+    "id": "cs115-515517-CSCS10010",
+    "name": "網路程式設計概論",
+    "department": "資訊工程學系",
+    "category": "major_required",
+    "credits": 3,
+    "teacher": "袁賢銘",
+    "time": [
+      "Thu-3",
+      "Thu-4"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 1,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "選修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSCS10010",
+    "cos_code": "CSCS10010",
+    "cos_ename": "Intro. to Network Programming",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=515517&lang=zh-tw"
+  },
+  {
+    "id": "cs115-515503-CSCS10011",
+    "name": "線性代數",
+    "department": "資訊工程學系",
+    "category": "major_required",
+    "credits": 3,
+    "teacher": "蕭子健",
+    "time": [
+      "Wed-3",
+      "Wed-4",
+      "Fri-7"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 1,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "必修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSCS10011",
+    "cos_code": "CSCS10011",
+    "cos_ename": "Linear Algebra",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=515503&lang=zh-tw"
+  },
+  {
+    "id": "cs115-515504-CSCS10011",
+    "name": "線性代數",
+    "department": "資訊工程學系",
+    "category": "major_required",
+    "credits": 3,
+    "teacher": "待聘",
+    "time": [
+      "Wed-3",
+      "Wed-4",
+      "Fri-7"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 1,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "必修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSCS10011",
+    "cos_code": "CSCS10011",
+    "cos_ename": "Linear Algebra",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=515504&lang=zh-tw"
+  },
+  {
+    "id": "cs115-535650-CSIC30107",
+    "name": "視訊壓縮",
+    "department": "資訊工程學系",
+    "category": "program_elective",
+    "credits": 3,
+    "teacher": "蔡文錦",
+    "time": [
+      "Mon-5",
+      "Mon-6",
+      "Thu-2"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 3,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "選修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSIC30107",
+    "cos_code": "CSIC30107",
+    "cos_ename": "Video Compression",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=535650&lang=zh-tw"
+  },
+  {
+    "id": "cs115-515515-CSCS10013",
+    "name": "計算機圖學概論",
+    "department": "資訊工程學系",
+    "category": "major_required",
+    "credits": 3,
+    "teacher": "林奕成",
+    "time": [
+      "Mon-3",
+      "Mon-4"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 1,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "選修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSCS10013",
+    "cos_code": "CSCS10013",
+    "cos_ename": "Introduction to Computer Graphics",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=515515&lang=zh-tw"
+  },
+  {
+    "id": "cs115-535513-CSIC30110",
+    "name": "計算機架構",
+    "department": "資訊工程學系",
+    "category": "program_elective",
+    "credits": 3,
+    "teacher": "張庭榕",
+    "time": [
+      "Tue-5",
+      "Tue-6"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 3,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "選修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSIC30110",
+    "cos_code": "CSIC30110",
+    "cos_ename": "Computer Architecture",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=535513&lang=zh-tw"
+  },
+  {
+    "id": "cs115-515500-CSCS10015",
+    "name": "計算機概論與程式設計",
+    "department": "資訊工程學系",
+    "category": "major_required",
+    "credits": 3,
+    "teacher": "張永儒",
+    "time": [
+      "Mon-5",
+      "Mon-6",
+      "Thu-2"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 1,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "必修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSCS10015",
+    "cos_code": "CSCS10015",
+    "cos_ename": "Introduction to Computers and Programming",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=515500&lang=zh-tw"
+  },
+  {
+    "id": "cs115-515501-CSCS10015",
+    "name": "計算機概論與程式設計",
+    "department": "資訊工程學系",
+    "category": "major_required",
+    "credits": 3,
+    "teacher": "詹力韋",
+    "time": [
+      "Mon-5",
+      "Mon-6",
+      "Thu-2"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 1,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "必修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSCS10015",
+    "cos_code": "CSCS10015",
+    "cos_ename": "Introduction to Computers and Programming",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=515501&lang=zh-tw"
+  },
+  {
+    "id": "cs115-515502-CSCS10015",
+    "name": "計算機概論與程式設計",
+    "department": "資訊工程學系",
+    "category": "major_required",
+    "credits": 3,
+    "teacher": "黃敬群",
+    "time": [
+      "Mon-5",
+      "Mon-6",
+      "Thu-2"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 1,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "必修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSCS10015",
+    "cos_code": "CSCS10015",
+    "cos_ename": "Introduction to Computers and Programming",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=515502&lang=zh-tw"
+  },
+  {
+    "id": "cs115-515610-CSCS20043",
+    "name": "計算機系統管理",
+    "department": "資訊工程學系",
+    "category": "major_required",
+    "credits": 3,
+    "teacher": "蔡孟勳",
+    "time": [
+      "Mon-5",
+      "Mon-6",
+      "Mon-7"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 2,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "選修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSCS20043",
+    "cos_code": "CSCS20043",
+    "cos_ename": "Computer System Administration",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=515610&lang=zh-tw"
+  },
+  {
+    "id": "cs115-515508-CSCS10016",
+    "name": "計算機網路概論",
+    "department": "資訊工程學系",
+    "category": "major_required",
+    "credits": 3,
+    "teacher": "蕭旭峰",
+    "time": [
+      "Tue-5",
+      "Tue-6"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 1,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "選修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSCS10016",
+    "cos_code": "CSCS10016",
+    "cos_ename": "Intro. to Computer Networks",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=515508&lang=zh-tw"
+  },
+  {
+    "id": "cs115-515509-CSCS10016",
+    "name": "計算機網路概論",
+    "department": "資訊工程學系",
+    "category": "major_required",
+    "credits": 3,
+    "teacher": "待聘",
+    "time": [
+      "Tue-5",
+      "Tue-6"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 1,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "選修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSCS10016",
+    "cos_code": "CSCS10016",
+    "cos_ename": "Intro. to Computer Networks",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=515509&lang=zh-tw"
+  },
+  {
+    "id": "cs115-515609-CSCS10022",
+    "name": "資料庫系統概論",
+    "department": "資訊工程學系",
+    "category": "major_required",
+    "credits": 3,
+    "teacher": "黃俊龍",
+    "time": [
+      "Mon-7",
+      "Thu-3",
+      "Thu-4"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 1,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "選修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSCS10022",
+    "cos_code": "CSCS10022",
+    "cos_ename": "Introduction to Database Systems  ",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=515609&lang=zh-tw"
+  },
+  {
+    "id": "cs115-515604-CSCS10020",
+    "name": "資訊工程研討",
+    "department": "資訊工程學系",
+    "category": "major_required",
+    "credits": 0,
+    "teacher": "王昱舜",
+    "time": [
+      "Mon-5",
+      "Mon-6"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 1,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "必修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSCS10020",
+    "cos_code": "CSCS10020",
+    "cos_ename": "Computer Science Seminars",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=515604&lang=zh-tw"
+  },
+  {
+    "id": "cs115-535605-CSIC30195",
+    "name": "開源核心網路設計與實作",
+    "department": "資訊工程學系",
+    "category": "program_elective",
+    "credits": 3,
+    "teacher": "陳志成、杜峯",
+    "time": [
+      "Mon-5",
+      "Mon-6",
+      "Mon-7"
+    ],
+    "campus": "光復",
+    "academic_year": "115",
+    "semester": "1",
+    "recommended_grade": 3,
+    "freshman_only": false,
+    "difficulty": 3,
+    "workload": 3,
+    "sweetness": 3,
+    "coolness": 3,
+    "tags": [
+      "資工",
+      "選修"
+    ],
+    "review": "",
+    "review_source": "官方課程時間表",
+    "assessment": {
+      "exam_load": "未註記",
+      "homework_load": "未註記",
+      "group_work": "未註記"
+    },
+    "syllabus": {
+      "available": false,
+      "title": "未找到",
+      "summary": ""
+    },
+    "source": "NYCU 課程時間表官方 API，115 學年第 1 學期，CSIC30195",
+    "cos_code": "CSIC30195",
+    "cos_ename": "Open-Source Core Network Design and Implementation",
+    "outline_url": "https://timetable.nycu.edu.tw/?r=main/crsoutline&Acy=115&Sem=1&CrsNo=535605&lang=zh-tw"
+  }
+]

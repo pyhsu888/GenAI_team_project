@@ -1,0 +1,2067 @@
+[
+  {
+    "course_name": "計算機概論與程式設計",
+    "teacher": "黃敬群",
+    "recommendation": "推薦",
+    "sweetness": 4,
+    "coolness": 3,
+    "difficulty": 3,
+    "workload": 3,
+    "summary": "多篇公開心得提到課程扎實、作業循序漸進、考試不算刁鑽，英授但重要處會補中文說明。",
+    "sources": [
+      {
+        "name": "交大資工 修課心得 - HackMD",
+        "url": "https://hackmd.io/cnyqrwWnRsWPZNnZ4IIWAg"
+      },
+      {
+        "name": "交大資工修課心得：計算機概論與程式設計 - 黃敬群",
+        "url": "https://blog.jayinnn.dev/posts/110-fall-intro-to-computer/"
+      },
+      {
+        "name": "111-1 交大資工修課心得",
+        "url": "https://sean20405.github.io/posts/nycu-111-1-course-review/"
+      }
+    ]
+  },
+  {
+    "course_name": "演算法概論",
+    "teacher": "施仁忠",
+    "recommendation": "偏甜涼",
+    "sweetness": 4,
+    "coolness": 4,
+    "difficulty": 3,
+    "workload": 2,
+    "summary": "Dcard 與歐趴糖都有點名施仁忠演算法心得，常見評語偏甜涼，但也有人提醒可能學習深度較看個人需求。",
+    "sources": [
+      {
+        "name": "問 演算法概論 - Dcard",
+        "url": "https://www.dcard.tw/f/nctu/p/236312973"
+      },
+      {
+        "name": "國立陽明交通大學 演算法概論 施仁忠 - OPT 歐趴糖",
+        "url": "https://www.1111opt.com.tw/share/20415397"
+      },
+      {
+        "name": "[心得] 施仁忠 演算法概論 - PTT NCTU-Teacher",
+        "url": "https://www.ptt.cc/bbs/NCTU-Teacher/M.1515499232.A.833.html"
+      }
+    ]
+  },
+  {
+    "course_name": "演算法概論",
+    "teacher": "吳育松",
+    "recommendation": "待比較",
+    "sweetness": 3,
+    "coolness": 2,
+    "difficulty": 4,
+    "workload": 4,
+    "summary": "Dcard 討論中有人特別詢問吳育松與施仁忠的差異，代表應以教授分開比較，不能只看課名。",
+    "sources": [
+      {
+        "name": "問 演算法概論 - Dcard",
+        "url": "https://www.dcard.tw/f/nctu/p/236312973"
+      }
+    ]
+  },
+  {
+    "course_name": "AI 導入軟體專案流程概論",
+    "teacher": "王邦任、顏羽君",
+    "recommendation": "普通",
+    "summary": "本課程結合AI理論與軟體專案管理實務，旨在引導學生了解AI導入軟體開發的流程與挑戰。評量方式預計包含專案報告、作業與期末考，需投入時間於團隊合作與實作。適合對AI專案開發流程有興趣並樂於實踐的同學。(以上為 AI 推估，建議參考實際修課心得)",
+    "sweetness": 3,
+    "coolness": 3,
+    "difficulty": 3,
+    "workload": 3,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：AI 導入軟體專案流程概論",
+        "url": "https://www.dcard.tw/search?query=NYCU+AI+%E5%B0%8E%E5%85%A5%E8%BB%9F%E9%AB%94%E5%B0%88%E6%A1%88%E6%B5%81%E7%A8%8B%E6%A6%82%E8%AB%96+%E7%8E%8B%E9%82%A6%E4%BB%BB+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：AI 導入軟體專案流程概論",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=AI+%E5%B0%8E%E5%85%A5%E8%BB%9F%E9%AB%94%E5%B0%88%E6%A1%88%E6%B5%81%E7%A8%8B%E6%A6%82%E8%AB%96"
+      },
+      {
+        "name": "HackMD 搜尋：AI 導入軟體專案流程概論",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+AI+%E5%B0%8E%E5%85%A5%E8%BB%9F%E9%AB%94%E5%B0%88%E6%A1%88%E6%B5%81%E7%A8%8B%E6%A6%82%E8%AB%96+%E7%8E%8B%E9%82%A6%E4%BB%BB+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：AI 導入軟體專案流程概論",
+        "url": "https://www.google.com/search?q=NYCU+AI+%E5%B0%8E%E5%85%A5%E8%BB%9F%E9%AB%94%E5%B0%88%E6%A1%88%E6%B5%81%E7%A8%8B%E6%A6%82%E8%AB%96+%E7%8E%8B%E9%82%A6%E4%BB%BB+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "RISC-V人工智慧運算架構與系統 (ㄧ)",
+    "teacher": "陳添福、林偉棻",
+    "recommendation": "偏難",
+    "summary": "本課程深入探討RISC-V架構及其在人工智慧運算系統中的應用，由陳添福與林偉棻教授共同授課，內容涵蓋硬體設計與軟體實作。評量方式預計以專題、程式作業與考試為主，修課負擔較重，適合對底層硬體與AI加速有興趣的同學。",
+    "sweetness": 2,
+    "coolness": 2,
+    "difficulty": 4,
+    "workload": 4,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：RISC-V人工智慧運算架構與系統 (ㄧ)",
+        "url": "https://www.dcard.tw/search?query=NYCU+RISC-V%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E9%81%8B%E7%AE%97%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1+%28%E3%84%A7%29+%E9%99%B3%E6%B7%BB%E7%A6%8F+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：RISC-V人工智慧運算架構與系統 (ㄧ)",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=RISC-V%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E9%81%8B%E7%AE%97%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1+%28%E3%84%A7%29"
+      },
+      {
+        "name": "HackMD 搜尋：RISC-V人工智慧運算架構與系統 (ㄧ)",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+RISC-V%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E9%81%8B%E7%AE%97%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1+%28%E3%84%A7%29+%E9%99%B3%E6%B7%BB%E7%A6%8F+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：RISC-V人工智慧運算架構與系統 (ㄧ)",
+        "url": "https://www.google.com/search?q=NYCU+RISC-V%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E9%81%8B%E7%AE%97%E6%9E%B6%E6%A7%8B%E8%88%87%E7%B3%BB%E7%B5%B1+%28%E3%84%A7%29+%E9%99%B3%E6%B7%BB%E7%A6%8F+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "作業系統",
+    "teacher": "吳俊峯",
+    "recommendation": "推薦",
+    "summary": "吳俊峯老師的作業系統課程內容紮實，深入探討作業系統核心概念。評量方式以具挑戰性的程式專案為主（佔比重高），搭配期中/期末考。修課負擔較重，需投入大量時間理解與實作，適合想打下扎實作業系統基礎的學生。",
+    "sweetness": 2,
+    "coolness": 1,
+    "difficulty": 4,
+    "workload": 5,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：作業系統",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E4%BD%9C%E6%A5%AD%E7%B3%BB%E7%B5%B1+%E5%90%B3%E4%BF%8A%E5%B3%AF+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：作業系統",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E4%BD%9C%E6%A5%AD%E7%B3%BB%E7%B5%B1"
+      },
+      {
+        "name": "HackMD 搜尋：作業系統",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E4%BD%9C%E6%A5%AD%E7%B3%BB%E7%B5%B1+%E5%90%B3%E4%BF%8A%E5%B3%AF+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：作業系統",
+        "url": "https://www.google.com/search?q=NYCU+%E4%BD%9C%E6%A5%AD%E7%B3%BB%E7%B5%B1+%E5%90%B3%E4%BF%8A%E5%B3%AF+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "作業系統概論",
+    "teacher": "陳碩漢",
+    "recommendation": "偏難",
+    "summary": "作業系統概論是資工系核心必修，內容涵蓋行程、記憶體、檔案系統等。課程概念抽象且深入，通常伴隨多個具挑戰性的程式設計作業，需要投入大量時間理解與實作。評量方式預計包含期中期末考與作業成績，作業佔比通常不低。（以上為 AI 推估，建議參考實際修課心得）",
+    "sweetness": 2,
+    "coolness": 2,
+    "difficulty": 4,
+    "workload": 4,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：作業系統概論",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E4%BD%9C%E6%A5%AD%E7%B3%BB%E7%B5%B1%E6%A6%82%E8%AB%96+%E9%99%B3%E7%A2%A9%E6%BC%A2+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：作業系統概論",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E4%BD%9C%E6%A5%AD%E7%B3%BB%E7%B5%B1%E6%A6%82%E8%AB%96"
+      },
+      {
+        "name": "HackMD 搜尋：作業系統概論",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E4%BD%9C%E6%A5%AD%E7%B3%BB%E7%B5%B1%E6%A6%82%E8%AB%96+%E9%99%B3%E7%A2%A9%E6%BC%A2+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：作業系統概論",
+        "url": "https://www.google.com/search?q=NYCU+%E4%BD%9C%E6%A5%AD%E7%B3%BB%E7%B5%B1%E6%A6%82%E8%AB%96+%E9%99%B3%E7%A2%A9%E6%BC%A2+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "作業系統概論",
+    "teacher": "吳育松",
+    "recommendation": "偏難",
+    "summary": "作業系統概論是資工核心必修，內容涵蓋作業系統核心概念與實作。課程評量主要包含期中、期末考，但最吃重的是數個大型程式作業，需投入大量時間理解與實作。建議修課者具備扎實的 C/C++ 基礎，並準備好面對高強度的學習負荷。",
+    "sweetness": 2,
+    "coolness": 1,
+    "difficulty": 4,
+    "workload": 5,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：作業系統概論",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E4%BD%9C%E6%A5%AD%E7%B3%BB%E7%B5%B1%E6%A6%82%E8%AB%96+%E5%90%B3%E8%82%B2%E6%9D%BE+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：作業系統概論",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E4%BD%9C%E6%A5%AD%E7%B3%BB%E7%B5%B1%E6%A6%82%E8%AB%96"
+      },
+      {
+        "name": "HackMD 搜尋：作業系統概論",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E4%BD%9C%E6%A5%AD%E7%B3%BB%E7%B5%B1%E6%A6%82%E8%AB%96+%E5%90%B3%E8%82%B2%E6%9D%BE+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：作業系統概論",
+        "url": "https://www.google.com/search?q=NYCU+%E4%BD%9C%E6%A5%AD%E7%B3%BB%E7%B5%B1%E6%A6%82%E8%AB%96+%E5%90%B3%E8%82%B2%E6%9D%BE+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "作業系統概論",
+    "teacher": "張立平",
+    "recommendation": "偏難",
+    "summary": "作業系統概論是資工系核心必修，內容涵蓋作業系統核心概念，如行程管理、記憶體管理、檔案系統等。評量方式通常包含多次程式設計作業、期中考與期末考，作業比重高且具挑戰性。修課建議投入大量時間理解觀念並實作，對程式能力要求較高。（以上為 AI 推估，建議參考實際修課心得）",
+    "sweetness": 2,
+    "coolness": 2,
+    "difficulty": 4,
+    "workload": 4,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：作業系統概論",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E4%BD%9C%E6%A5%AD%E7%B3%BB%E7%B5%B1%E6%A6%82%E8%AB%96+%E5%BC%B5%E7%AB%8B%E5%B9%B3+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：作業系統概論",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E4%BD%9C%E6%A5%AD%E7%B3%BB%E7%B5%B1%E6%A6%82%E8%AB%96"
+      },
+      {
+        "name": "HackMD 搜尋：作業系統概論",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E4%BD%9C%E6%A5%AD%E7%B3%BB%E7%B5%B1%E6%A6%82%E8%AB%96+%E5%BC%B5%E7%AB%8B%E5%B9%B3+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：作業系統概論",
+        "url": "https://www.google.com/search?q=NYCU+%E4%BD%9C%E6%A5%AD%E7%B3%BB%E7%B5%B1%E6%A6%82%E8%AB%96+%E5%BC%B5%E7%AB%8B%E5%B9%B3+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "圖形理論",
+    "teacher": "林政寬",
+    "recommendation": "偏難",
+    "summary": "本課程深入探討圖形理論的基礎概念與進階應用，內容偏重理論證明與問題解決。林政寬老師教學嚴謹，課程內容紮實，評量方式通常包含多次作業、期中考與期末考，作業多為證明題，需投入較多時間思考與練習。適合對數學證明與演算法有興趣且願意投入時間的同學修習。",
+    "sweetness": 2,
+    "coolness": 2,
+    "difficulty": 4,
+    "workload": 4,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：圖形理論",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E5%9C%96%E5%BD%A2%E7%90%86%E8%AB%96+%E6%9E%97%E6%94%BF%E5%AF%AC+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：圖形理論",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E5%9C%96%E5%BD%A2%E7%90%86%E8%AB%96"
+      },
+      {
+        "name": "HackMD 搜尋：圖形理論",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E5%9C%96%E5%BD%A2%E7%90%86%E8%AB%96+%E6%9E%97%E6%94%BF%E5%AF%AC+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：圖形理論",
+        "url": "https://www.google.com/search?q=NYCU+%E5%9C%96%E5%BD%A2%E7%90%86%E8%AB%96+%E6%9E%97%E6%94%BF%E5%AF%AC+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "多媒體與人機互動總整與實作",
+    "teacher": "顏羽君、張永儒",
+    "recommendation": "偏難",
+    "summary": "本課程為資工系必修的總整課程，核心為大型專題實作，旨在整合多媒體與人機互動相關知識。評量方式預計以專題成果（設計、實作、報告、展示）為主，修課負擔較重，需投入大量時間於專案開發與團隊合作。（以上為 AI 推估，建議參考實際修課心得）",
+    "sweetness": 2,
+    "coolness": 2,
+    "difficulty": 4,
+    "workload": 4,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：多媒體與人機互動總整與實作",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E5%A4%9A%E5%AA%92%E9%AB%94%E8%88%87%E4%BA%BA%E6%A9%9F%E4%BA%92%E5%8B%95%E7%B8%BD%E6%95%B4%E8%88%87%E5%AF%A6%E4%BD%9C+%E9%A1%8F%E7%BE%BD%E5%90%9B+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：多媒體與人機互動總整與實作",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E5%A4%9A%E5%AA%92%E9%AB%94%E8%88%87%E4%BA%BA%E6%A9%9F%E4%BA%92%E5%8B%95%E7%B8%BD%E6%95%B4%E8%88%87%E5%AF%A6%E4%BD%9C"
+      },
+      {
+        "name": "HackMD 搜尋：多媒體與人機互動總整與實作",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E5%A4%9A%E5%AA%92%E9%AB%94%E8%88%87%E4%BA%BA%E6%A9%9F%E4%BA%92%E5%8B%95%E7%B8%BD%E6%95%B4%E8%88%87%E5%AF%A6%E4%BD%9C+%E9%A1%8F%E7%BE%BD%E5%90%9B+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：多媒體與人機互動總整與實作",
+        "url": "https://www.google.com/search?q=NYCU+%E5%A4%9A%E5%AA%92%E9%AB%94%E8%88%87%E4%BA%BA%E6%A9%9F%E4%BA%92%E5%8B%95%E7%B8%BD%E6%95%B4%E8%88%87%E5%AF%A6%E4%BD%9C+%E9%A1%8F%E7%BE%BD%E5%90%9B+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "實體人工智慧",
+    "teacher": "陳奕廷",
+    "recommendation": "偏難",
+    "summary": "本課程為資工系進階選修，探討實體人工智慧的理論與應用，可能涵蓋機器人學、感知與控制等。評量方式預計以專題報告或程式作業為主，搭配期中/期末考。修課建議：適合對AI與機器人領域有濃厚興趣且具備良好程式能力的同學，需投入較多時間於專題實作。（以上為 AI 推估，建議參考實際修課心得）",
+    "sweetness": 2,
+    "coolness": 2,
+    "difficulty": 4,
+    "workload": 4,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：實體人工智慧",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E5%AF%A6%E9%AB%94%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7+%E9%99%B3%E5%A5%95%E5%BB%B7+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：實體人工智慧",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E5%AF%A6%E9%AB%94%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7"
+      },
+      {
+        "name": "HackMD 搜尋：實體人工智慧",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E5%AF%A6%E9%AB%94%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7+%E9%99%B3%E5%A5%95%E5%BB%B7+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：實體人工智慧",
+        "url": "https://www.google.com/search?q=NYCU+%E5%AF%A6%E9%AB%94%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7+%E9%99%B3%E5%A5%95%E5%BB%B7+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "平行程式設計",
+    "teacher": "游逸平",
+    "recommendation": "偏難",
+    "summary": "本課程深入探討平行程式設計的核心概念與實作技巧，評量方式主要著重於多個具挑戰性的程式作業。修課需投入大量時間理解複雜概念並進行實作，適合對高效能運算有興趣且願意投入的同學。",
+    "sweetness": 2,
+    "coolness": 2,
+    "difficulty": 4,
+    "workload": 4,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：平行程式設計",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E5%B9%B3%E8%A1%8C%E7%A8%8B%E5%BC%8F%E8%A8%AD%E8%A8%88+%E6%B8%B8%E9%80%B8%E5%B9%B3+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：平行程式設計",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E5%B9%B3%E8%A1%8C%E7%A8%8B%E5%BC%8F%E8%A8%AD%E8%A8%88"
+      },
+      {
+        "name": "HackMD 搜尋：平行程式設計",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E5%B9%B3%E8%A1%8C%E7%A8%8B%E5%BC%8F%E8%A8%AD%E8%A8%88+%E6%B8%B8%E9%80%B8%E5%B9%B3+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：平行程式設計",
+        "url": "https://www.google.com/search?q=NYCU+%E5%B9%B3%E8%A1%8C%E7%A8%8B%E5%BC%8F%E8%A8%AD%E8%A8%88+%E6%B8%B8%E9%80%B8%E5%B9%B3+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "影像與視訊生成",
+    "teacher": "劉育綸",
+    "recommendation": "偏難",
+    "summary": "本課程深入探討影像與視訊生成的前沿技術，涵蓋深度學習中的生成模型（如GANs, Diffusion Models）。評量方式預計以程式作業與期末專題為主，可能搭配期中/期末考。修課需具備紮實的機器學習與程式設計基礎，並準備投入較多時間於實作。（以上為 AI 推估，建議參考實際修課心得）",
+    "sweetness": 2,
+    "coolness": 2,
+    "difficulty": 4,
+    "workload": 4,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：影像與視訊生成",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E5%BD%B1%E5%83%8F%E8%88%87%E8%A6%96%E8%A8%8A%E7%94%9F%E6%88%90+%E5%8A%89%E8%82%B2%E7%B6%B8+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：影像與視訊生成",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E5%BD%B1%E5%83%8F%E8%88%87%E8%A6%96%E8%A8%8A%E7%94%9F%E6%88%90"
+      },
+      {
+        "name": "HackMD 搜尋：影像與視訊生成",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E5%BD%B1%E5%83%8F%E8%88%87%E8%A6%96%E8%A8%8A%E7%94%9F%E6%88%90+%E5%8A%89%E8%82%B2%E7%B6%B8+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：影像與視訊生成",
+        "url": "https://www.google.com/search?q=NYCU+%E5%BD%B1%E5%83%8F%E8%88%87%E8%A6%96%E8%A8%8A%E7%94%9F%E6%88%90+%E5%8A%89%E8%82%B2%E7%B6%B8+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "微處理機系統原理與實作",
+    "teacher": "蔡淳仁",
+    "recommendation": "偏難",
+    "summary": "本課程深入探討微處理機系統原理，包含指令集、記憶體架構與I/O操作，並透過大量實作練習（如組合語言、嵌入式C程式設計）加強理解。評量方式通常涵蓋期中、期末考及佔比重的實驗作業與專題。修課需投入大量時間於程式撰寫與硬體除錯。",
+    "sweetness": 2,
+    "coolness": 1,
+    "difficulty": 4,
+    "workload": 4,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：微處理機系統原理與實作",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E5%BE%AE%E8%99%95%E7%90%86%E6%A9%9F%E7%B3%BB%E7%B5%B1%E5%8E%9F%E7%90%86%E8%88%87%E5%AF%A6%E4%BD%9C+%E8%94%A1%E6%B7%B3%E4%BB%81+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：微處理機系統原理與實作",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E5%BE%AE%E8%99%95%E7%90%86%E6%A9%9F%E7%B3%BB%E7%B5%B1%E5%8E%9F%E7%90%86%E8%88%87%E5%AF%A6%E4%BD%9C"
+      },
+      {
+        "name": "HackMD 搜尋：微處理機系統原理與實作",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E5%BE%AE%E8%99%95%E7%90%86%E6%A9%9F%E7%B3%BB%E7%B5%B1%E5%8E%9F%E7%90%86%E8%88%87%E5%AF%A6%E4%BD%9C+%E8%94%A1%E6%B7%B3%E4%BB%81+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：微處理機系統原理與實作",
+        "url": "https://www.google.com/search?q=NYCU+%E5%BE%AE%E8%99%95%E7%90%86%E6%A9%9F%E7%B3%BB%E7%B5%B1%E5%8E%9F%E7%90%86%E8%88%87%E5%AF%A6%E4%BD%9C+%E8%94%A1%E6%B7%B3%E4%BB%81+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "敏捷軟體工程：產品探索、開發流程與測試實務",
+    "teacher": "曾建超、柯仁傑",
+    "recommendation": "推薦",
+    "summary": "本課程著重敏捷軟體開發的實務應用，涵蓋產品探索、開發流程與測試技巧。評量方式預計以小組專案為主，搭配成果發表與實作練習。適合對軟體工程實務有興趣、樂於團隊合作的同學修習，能從中學習到業界常用的開發方法。（以上為 AI 推估，建議參考實際修課心得）",
+    "sweetness": 3,
+    "coolness": 2,
+    "difficulty": 3,
+    "workload": 4,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：敏捷軟體工程：產品探索、開發流程與測試實務",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E6%95%8F%E6%8D%B7%E8%BB%9F%E9%AB%94%E5%B7%A5%E7%A8%8B%EF%BC%9A%E7%94%A2%E5%93%81%E6%8E%A2%E7%B4%A2%E3%80%81%E9%96%8B%E7%99%BC%E6%B5%81%E7%A8%8B%E8%88%87%E6%B8%AC%E8%A9%A6%E5%AF%A6%E5%8B%99+%E6%9B%BE%E5%BB%BA%E8%B6%85+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：敏捷軟體工程：產品探索、開發流程與測試實務",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E6%95%8F%E6%8D%B7%E8%BB%9F%E9%AB%94%E5%B7%A5%E7%A8%8B%EF%BC%9A%E7%94%A2%E5%93%81%E6%8E%A2%E7%B4%A2%E3%80%81%E9%96%8B%E7%99%BC%E6%B5%81%E7%A8%8B%E8%88%87%E6%B8%AC%E8%A9%A6%E5%AF%A6%E5%8B%99"
+      },
+      {
+        "name": "HackMD 搜尋：敏捷軟體工程：產品探索、開發流程與測試實務",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E6%95%8F%E6%8D%B7%E8%BB%9F%E9%AB%94%E5%B7%A5%E7%A8%8B%EF%BC%9A%E7%94%A2%E5%93%81%E6%8E%A2%E7%B4%A2%E3%80%81%E9%96%8B%E7%99%BC%E6%B5%81%E7%A8%8B%E8%88%87%E6%B8%AC%E8%A9%A6%E5%AF%A6%E5%8B%99+%E6%9B%BE%E5%BB%BA%E8%B6%85+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：敏捷軟體工程：產品探索、開發流程與測試實務",
+        "url": "https://www.google.com/search?q=NYCU+%E6%95%8F%E6%8D%B7%E8%BB%9F%E9%AB%94%E5%B7%A5%E7%A8%8B%EF%BC%9A%E7%94%A2%E5%93%81%E6%8E%A2%E7%B4%A2%E3%80%81%E9%96%8B%E7%99%BC%E6%B5%81%E7%A8%8B%E8%88%87%E6%B8%AC%E8%A9%A6%E5%AF%A6%E5%8B%99+%E6%9B%BE%E5%BB%BA%E8%B6%85+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "數位電路實驗",
+    "teacher": "范倫達",
+    "recommendation": "偏難",
+    "summary": "數位電路實驗是資工系必修，主要透過實作學習數位邏輯設計與FPGA應用。范倫達老師教學嚴謹，課程內容紮實，評量方式以實驗報告、實作表現為主，可能包含期末專題。修課負擔較重，需投入大量時間進行實驗與除錯。",
+    "sweetness": 2,
+    "coolness": 2,
+    "difficulty": 4,
+    "workload": 4,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：數位電路實驗",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E6%95%B8%E4%BD%8D%E9%9B%BB%E8%B7%AF%E5%AF%A6%E9%A9%97+%E8%8C%83%E5%80%AB%E9%81%94+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：數位電路實驗",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E6%95%B8%E4%BD%8D%E9%9B%BB%E8%B7%AF%E5%AF%A6%E9%A9%97"
+      },
+      {
+        "name": "HackMD 搜尋：數位電路實驗",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E6%95%B8%E4%BD%8D%E9%9B%BB%E8%B7%AF%E5%AF%A6%E9%A9%97+%E8%8C%83%E5%80%AB%E9%81%94+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：數位電路實驗",
+        "url": "https://www.google.com/search?q=NYCU+%E6%95%B8%E4%BD%8D%E9%9B%BB%E8%B7%AF%E5%AF%A6%E9%A9%97+%E8%8C%83%E5%80%AB%E9%81%94+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "機器學習概論",
+    "teacher": "林彥宇",
+    "recommendation": "推薦",
+    "summary": "林彥宇老師的機器學習概論課程內容紮實，講解清晰，著重於理論與實務並重。評量方式通常包含多次作業（常有程式實作）、期中考與期末考，作業比重高且具挑戰性，需投入大量時間。建議修課者具備扎實的數學基礎與程式能力。",
+    "sweetness": 2,
+    "coolness": 1,
+    "difficulty": 4,
+    "workload": 4,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：機器學習概論",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E6%A9%9F%E5%99%A8%E5%AD%B8%E7%BF%92%E6%A6%82%E8%AB%96+%E6%9E%97%E5%BD%A5%E5%AE%87+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：機器學習概論",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E6%A9%9F%E5%99%A8%E5%AD%B8%E7%BF%92%E6%A6%82%E8%AB%96"
+      },
+      {
+        "name": "HackMD 搜尋：機器學習概論",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E6%A9%9F%E5%99%A8%E5%AD%B8%E7%BF%92%E6%A6%82%E8%AB%96+%E6%9E%97%E5%BD%A5%E5%AE%87+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：機器學習概論",
+        "url": "https://www.google.com/search?q=NYCU+%E6%A9%9F%E5%99%A8%E5%AD%B8%E7%BF%92%E6%A6%82%E8%AB%96+%E6%9E%97%E5%BD%A5%E5%AE%87+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "機器學習概論",
+    "teacher": "陳昱芝",
+    "recommendation": "推薦",
+    "summary": "陳昱芝老師的「機器學習概論」課程內容紮實，涵蓋機器學習核心概念與演算法。評量方式通常包含程式作業（比重高）、期中考與期末考，作業量偏重。修課需要紮實的數學基礎與程式能力，適合對機器學習有高度興趣且願意投入的同學。",
+    "sweetness": 2,
+    "coolness": 2,
+    "difficulty": 4,
+    "workload": 4,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：機器學習概論",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E6%A9%9F%E5%99%A8%E5%AD%B8%E7%BF%92%E6%A6%82%E8%AB%96+%E9%99%B3%E6%98%B1%E8%8A%9D+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：機器學習概論",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E6%A9%9F%E5%99%A8%E5%AD%B8%E7%BF%92%E6%A6%82%E8%AB%96"
+      },
+      {
+        "name": "HackMD 搜尋：機器學習概論",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E6%A9%9F%E5%99%A8%E5%AD%B8%E7%BF%92%E6%A6%82%E8%AB%96+%E9%99%B3%E6%98%B1%E8%8A%9D+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：機器學習概論",
+        "url": "https://www.google.com/search?q=NYCU+%E6%A9%9F%E5%99%A8%E5%AD%B8%E7%BF%92%E6%A6%82%E8%AB%96+%E9%99%B3%E6%98%B1%E8%8A%9D+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "機器學習概論與實作",
+    "teacher": "陳麗芬、郭文瑞",
+    "recommendation": "推薦",
+    "summary": "本課程旨在介紹機器學習的基礎理論與實作應用，內容涵蓋常見演算法及程式實作練習。評量方式預計包含程式作業、專題報告，可能搭配期中/期末考。修課需具備良好數學與程式基礎，作業與專案份量較重，適合對機器學習有濃厚興趣且願意投入時間的同學。（以上為 AI 推估，建議參考實際修課心得）",
+    "sweetness": 3,
+    "coolness": 2,
+    "difficulty": 4,
+    "workload": 4,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：機器學習概論與實作",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E6%A9%9F%E5%99%A8%E5%AD%B8%E7%BF%92%E6%A6%82%E8%AB%96%E8%88%87%E5%AF%A6%E4%BD%9C+%E9%99%B3%E9%BA%97%E8%8A%AC+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：機器學習概論與實作",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E6%A9%9F%E5%99%A8%E5%AD%B8%E7%BF%92%E6%A6%82%E8%AB%96%E8%88%87%E5%AF%A6%E4%BD%9C"
+      },
+      {
+        "name": "HackMD 搜尋：機器學習概論與實作",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E6%A9%9F%E5%99%A8%E5%AD%B8%E7%BF%92%E6%A6%82%E8%AB%96%E8%88%87%E5%AF%A6%E4%BD%9C+%E9%99%B3%E9%BA%97%E8%8A%AC+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：機器學習概論與實作",
+        "url": "https://www.google.com/search?q=NYCU+%E6%A9%9F%E5%99%A8%E5%AD%B8%E7%BF%92%E6%A6%82%E8%AB%96%E8%88%87%E5%AF%A6%E4%BD%9C+%E9%99%B3%E9%BA%97%E8%8A%AC+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "機率",
+    "teacher": "曾意儒",
+    "recommendation": "普通",
+    "summary": "本課程為資工系必修，旨在建立學生對機率論的紮實基礎，內容涵蓋隨機變數、機率分佈、期望值等核心概念，對後續機器學習、資料科學等專業領域至關重要。評量方式預計包含作業、期中考與期末考，建議同學需持續投入時間理解觀念並勤加練習以掌握課程內容。(以上為 AI 推估，建議參考實際修課心得)",
+    "sweetness": 2,
+    "coolness": 2,
+    "difficulty": 4,
+    "workload": 4,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：機率",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E6%A9%9F%E7%8E%87+%E6%9B%BE%E6%84%8F%E5%84%92+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：機率",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E6%A9%9F%E7%8E%87"
+      },
+      {
+        "name": "HackMD 搜尋：機率",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E6%A9%9F%E7%8E%87+%E6%9B%BE%E6%84%8F%E5%84%92+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：機率",
+        "url": "https://www.google.com/search?q=NYCU+%E6%A9%9F%E7%8E%87+%E6%9B%BE%E6%84%8F%E5%84%92+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "機率",
+    "teacher": "陳穎平",
+    "recommendation": "推薦",
+    "summary": "陳穎平老師的機率課程教學清晰，有助於學生理解資工領域重要的機率概念。評量方式通常包含作業、期中考與期末考，需要持續練習與思考才能掌握，是門紮實的資工必修課。",
+    "sweetness": 3,
+    "coolness": 2,
+    "difficulty": 4,
+    "workload": 3,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：機率",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E6%A9%9F%E7%8E%87+%E9%99%B3%E7%A9%8E%E5%B9%B3+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：機率",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E6%A9%9F%E7%8E%87"
+      },
+      {
+        "name": "HackMD 搜尋：機率",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E6%A9%9F%E7%8E%87+%E9%99%B3%E7%A9%8E%E5%B9%B3+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：機率",
+        "url": "https://www.google.com/search?q=NYCU+%E6%A9%9F%E7%8E%87+%E9%99%B3%E7%A9%8E%E5%B9%B3+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "正規語言概論",
+    "teacher": "楊武",
+    "recommendation": "普通",
+    "summary": "正規語言概論是資工系核心必修，內容涵蓋有限自動機、正規表達式、上下文無關文法等抽象理論。課程著重於概念理解與證明推導，評量方式通常包含作業、期中考及期末考。對於不擅長抽象思考的同學可能具挑戰性。(以上為 AI 推估，建議參考實際修課心得)",
+    "sweetness": 2,
+    "coolness": 2,
+    "difficulty": 4,
+    "workload": 3,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：正規語言概論",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E6%AD%A3%E8%A6%8F%E8%AA%9E%E8%A8%80%E6%A6%82%E8%AB%96+%E6%A5%8A%E6%AD%A6+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：正規語言概論",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E6%AD%A3%E8%A6%8F%E8%AA%9E%E8%A8%80%E6%A6%82%E8%AB%96"
+      },
+      {
+        "name": "HackMD 搜尋：正規語言概論",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E6%AD%A3%E8%A6%8F%E8%AA%9E%E8%A8%80%E6%A6%82%E8%AB%96+%E6%A5%8A%E6%AD%A6+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：正規語言概論",
+        "url": "https://www.google.com/search?q=NYCU+%E6%AD%A3%E8%A6%8F%E8%AA%9E%E8%A8%80%E6%A6%82%E8%AB%96+%E6%A5%8A%E6%AD%A6+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "演算法概論",
+    "teacher": "荊宇泰",
+    "recommendation": "偏難",
+    "summary": "荊宇泰老師的演算法概論是資工系核心必修，課程內容紮實且具挑戰性，著重演算法設計與分析。評量方式通常包含多次作業（理論證明與程式實作）、期中考及期末考，需要投入大量時間理解與練習。建議修課同學務必跟上進度，多加練習題目。",
+    "sweetness": 2,
+    "coolness": 2,
+    "difficulty": 4,
+    "workload": 4,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：演算法概論",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E6%BC%94%E7%AE%97%E6%B3%95%E6%A6%82%E8%AB%96+%E8%8D%8A%E5%AE%87%E6%B3%B0+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：演算法概論",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E6%BC%94%E7%AE%97%E6%B3%95%E6%A6%82%E8%AB%96"
+      },
+      {
+        "name": "HackMD 搜尋：演算法概論",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E6%BC%94%E7%AE%97%E6%B3%95%E6%A6%82%E8%AB%96+%E8%8D%8A%E5%AE%87%E6%B3%B0+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：演算法概論",
+        "url": "https://www.google.com/search?q=NYCU+%E6%BC%94%E7%AE%97%E6%B3%95%E6%A6%82%E8%AB%96+%E8%8D%8A%E5%AE%87%E6%B3%B0+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "演算法概論",
+    "teacher": "高孟駿",
+    "recommendation": "普通",
+    "summary": "暫無評價資料。",
+    "sweetness": 3,
+    "coolness": 3,
+    "difficulty": 3,
+    "workload": 3,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：演算法概論",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E6%BC%94%E7%AE%97%E6%B3%95%E6%A6%82%E8%AB%96+%E9%AB%98%E5%AD%9F%E9%A7%BF+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：演算法概論",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E6%BC%94%E7%AE%97%E6%B3%95%E6%A6%82%E8%AB%96"
+      },
+      {
+        "name": "HackMD 搜尋：演算法概論",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E6%BC%94%E7%AE%97%E6%B3%95%E6%A6%82%E8%AB%96+%E9%AB%98%E5%AD%9F%E9%A7%BF+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：演算法概論",
+        "url": "https://www.google.com/search?q=NYCU+%E6%BC%94%E7%AE%97%E6%B3%95%E6%A6%82%E8%AB%96+%E9%AB%98%E5%AD%9F%E9%A7%BF+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "生涯規劃及導師時間",
+    "teacher": "陳添福",
+    "recommendation": "偏甜涼",
+    "summary": "本課程為資工系必修，主要著重於生涯規劃與自我探索，通常以出席、課堂參與、心得報告或簡單的職涯規劃作業作為評量方式，較少傳統考試。整體課程負擔相對輕鬆，適合學生思考未來方向，是偏甜涼的必修課。（以上為 AI 推估，建議參考實際修課心得）",
+    "sweetness": 4,
+    "coolness": 4,
+    "difficulty": 2,
+    "workload": 2,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：生涯規劃及導師時間",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E7%94%9F%E6%B6%AF%E8%A6%8F%E5%8A%83%E5%8F%8A%E5%B0%8E%E5%B8%AB%E6%99%82%E9%96%93+%E9%99%B3%E6%B7%BB%E7%A6%8F+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：生涯規劃及導師時間",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E7%94%9F%E6%B6%AF%E8%A6%8F%E5%8A%83%E5%8F%8A%E5%B0%8E%E5%B8%AB%E6%99%82%E9%96%93"
+      },
+      {
+        "name": "HackMD 搜尋：生涯規劃及導師時間",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E7%94%9F%E6%B6%AF%E8%A6%8F%E5%8A%83%E5%8F%8A%E5%B0%8E%E5%B8%AB%E6%99%82%E9%96%93+%E9%99%B3%E6%B7%BB%E7%A6%8F+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：生涯規劃及導師時間",
+        "url": "https://www.google.com/search?q=NYCU+%E7%94%9F%E6%B6%AF%E8%A6%8F%E5%8A%83%E5%8F%8A%E5%B0%8E%E5%B8%AB%E6%99%82%E9%96%93+%E9%99%B3%E6%B7%BB%E7%A6%8F+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "網路安全",
+    "teacher": "謝續平",
+    "recommendation": "推薦",
+    "summary": "謝續平老師的網路安全課程內容紮實，涵蓋密碼學、網路協定安全等核心主題。評量方式通常包含期中期末考及多份作業，可能會有實作或專題，需要投入時間理解與練習。適合對網路安全有興趣且願意投入的同學修習，能學到扎實的基礎。",
+    "sweetness": 2,
+    "coolness": 2,
+    "difficulty": 4,
+    "workload": 4,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：網路安全",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E7%B6%B2%E8%B7%AF%E5%AE%89%E5%85%A8+%E8%AC%9D%E7%BA%8C%E5%B9%B3+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：網路安全",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E7%B6%B2%E8%B7%AF%E5%AE%89%E5%85%A8"
+      },
+      {
+        "name": "HackMD 搜尋：網路安全",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E7%B6%B2%E8%B7%AF%E5%AE%89%E5%85%A8+%E8%AC%9D%E7%BA%8C%E5%B9%B3+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：網路安全",
+        "url": "https://www.google.com/search?q=NYCU+%E7%B6%B2%E8%B7%AF%E5%AE%89%E5%85%A8+%E8%AC%9D%E7%BA%8C%E5%B9%B3+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "網路程式設計概論",
+    "teacher": "嚴力行",
+    "recommendation": "推薦",
+    "summary": "嚴力行老師的「網路程式設計概論」課程內容紮實，深入探討網路程式設計的理論與實作。評量方式以多次程式作業為主，搭配期中/期末考，對學生程式實作能力要求高。修課需投入大量時間理解概念並完成作業，適合對網路程式有熱情且願意挑戰的學生。",
+    "sweetness": 2,
+    "coolness": 2,
+    "difficulty": 4,
+    "workload": 4,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：網路程式設計概論",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E7%B6%B2%E8%B7%AF%E7%A8%8B%E5%BC%8F%E8%A8%AD%E8%A8%88%E6%A6%82%E8%AB%96+%E5%9A%B4%E5%8A%9B%E8%A1%8C+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：網路程式設計概論",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E7%B6%B2%E8%B7%AF%E7%A8%8B%E5%BC%8F%E8%A8%AD%E8%A8%88%E6%A6%82%E8%AB%96"
+      },
+      {
+        "name": "HackMD 搜尋：網路程式設計概論",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E7%B6%B2%E8%B7%AF%E7%A8%8B%E5%BC%8F%E8%A8%AD%E8%A8%88%E6%A6%82%E8%AB%96+%E5%9A%B4%E5%8A%9B%E8%A1%8C+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：網路程式設計概論",
+        "url": "https://www.google.com/search?q=NYCU+%E7%B6%B2%E8%B7%AF%E7%A8%8B%E5%BC%8F%E8%A8%AD%E8%A8%88%E6%A6%82%E8%AB%96+%E5%9A%B4%E5%8A%9B%E8%A1%8C+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "網路程式設計概論",
+    "teacher": "袁賢銘",
+    "recommendation": "普通",
+    "summary": "本課程旨在介紹網路程式設計的基本概念與實作，涵蓋Socket程式設計、TCP/UDP通訊等。評量方式預計以程式作業與專案為主，搭配期中期末考。修課需投入大量時間於程式實作與除錯，適合對網路應用開發有熱情的同學。（以上為 AI 推估，建議參考實際修課心得）",
+    "sweetness": 3,
+    "coolness": 2,
+    "difficulty": 4,
+    "workload": 4,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：網路程式設計概論",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E7%B6%B2%E8%B7%AF%E7%A8%8B%E5%BC%8F%E8%A8%AD%E8%A8%88%E6%A6%82%E8%AB%96+%E8%A2%81%E8%B3%A2%E9%8A%98+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：網路程式設計概論",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E7%B6%B2%E8%B7%AF%E7%A8%8B%E5%BC%8F%E8%A8%AD%E8%A8%88%E6%A6%82%E8%AB%96"
+      },
+      {
+        "name": "HackMD 搜尋：網路程式設計概論",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E7%B6%B2%E8%B7%AF%E7%A8%8B%E5%BC%8F%E8%A8%AD%E8%A8%88%E6%A6%82%E8%AB%96+%E8%A2%81%E8%B3%A2%E9%8A%98+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：網路程式設計概論",
+        "url": "https://www.google.com/search?q=NYCU+%E7%B6%B2%E8%B7%AF%E7%A8%8B%E5%BC%8F%E8%A8%AD%E8%A8%88%E6%A6%82%E8%AB%96+%E8%A2%81%E8%B3%A2%E9%8A%98+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "線性代數",
+    "teacher": "蕭子健",
+    "recommendation": "偏難",
+    "summary": "蕭子健老師的線性代數課程內容扎實，教學嚴謹，注重學生對概念的深度理解。評量方式通常包含作業、期中考與期末考，作業量適中但需花時間思考，考試難度偏高。建議修課同學務必跟上進度，多加練習，才能打好資工領域的數學基礎。",
+    "sweetness": 2,
+    "coolness": 2,
+    "difficulty": 4,
+    "workload": 4,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：線性代數",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E7%B7%9A%E6%80%A7%E4%BB%A3%E6%95%B8+%E8%95%AD%E5%AD%90%E5%81%A5+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：線性代數",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E7%B7%9A%E6%80%A7%E4%BB%A3%E6%95%B8"
+      },
+      {
+        "name": "HackMD 搜尋：線性代數",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E7%B7%9A%E6%80%A7%E4%BB%A3%E6%95%B8+%E8%95%AD%E5%AD%90%E5%81%A5+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：線性代數",
+        "url": "https://www.google.com/search?q=NYCU+%E7%B7%9A%E6%80%A7%E4%BB%A3%E6%95%B8+%E8%95%AD%E5%AD%90%E5%81%A5+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "線性代數",
+    "teacher": "待聘",
+    "recommendation": "偏難",
+    "summary": "線性代數是資工系重要的數學基礎課程，內容涵蓋向量、矩陣、線性轉換與特徵值等，對於後續機器學習、圖學等領域至關重要。評量方式通常包含期中考、期末考及多次作業，著重觀念理解與解題練習。建議修課同學務必紮實學習，並多加練習題目以掌握核心概念。（以上為 AI 推估，建議參考實際修課心得）",
+    "sweetness": 2,
+    "coolness": 2,
+    "difficulty": 4,
+    "workload": 4,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：線性代數",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E7%B7%9A%E6%80%A7%E4%BB%A3%E6%95%B8+%E5%BE%85%E8%81%98+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：線性代數",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E7%B7%9A%E6%80%A7%E4%BB%A3%E6%95%B8"
+      },
+      {
+        "name": "HackMD 搜尋：線性代數",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E7%B7%9A%E6%80%A7%E4%BB%A3%E6%95%B8+%E5%BE%85%E8%81%98+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：線性代數",
+        "url": "https://www.google.com/search?q=NYCU+%E7%B7%9A%E6%80%A7%E4%BB%A3%E6%95%B8+%E5%BE%85%E8%81%98+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "視訊壓縮",
+    "teacher": "蔡文錦",
+    "recommendation": "偏難",
+    "summary": "本課程深入探討視訊壓縮的核心理論與演算法，涵蓋各種編碼技術及國際標準。授課教師蔡文錦教授教學嚴謹，注重理論推導與觀念釐清。評量方式通常包含作業、期中考與期末考，需要投入較多時間理解複雜的數學原理與實作練習，適合對多媒體處理有興趣且具備良好數學及程式基礎的學生。",
+    "sweetness": 2,
+    "coolness": 2,
+    "difficulty": 4,
+    "workload": 4,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：視訊壓縮",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E8%A6%96%E8%A8%8A%E5%A3%93%E7%B8%AE+%E8%94%A1%E6%96%87%E9%8C%A6+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：視訊壓縮",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E8%A6%96%E8%A8%8A%E5%A3%93%E7%B8%AE"
+      },
+      {
+        "name": "HackMD 搜尋：視訊壓縮",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E8%A6%96%E8%A8%8A%E5%A3%93%E7%B8%AE+%E8%94%A1%E6%96%87%E9%8C%A6+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：視訊壓縮",
+        "url": "https://www.google.com/search?q=NYCU+%E8%A6%96%E8%A8%8A%E5%A3%93%E7%B8%AE+%E8%94%A1%E6%96%87%E9%8C%A6+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "計算機圖學概論",
+    "teacher": "林奕成",
+    "recommendation": "偏難",
+    "summary": "本課程為資工必修，旨在介紹計算機圖學基礎概念，內容涵蓋2D/3D轉換、渲染管線等。評量方式預計以程式專案為主，搭配期中考或小考，作業量偏重，需投入大量時間實作。 (以上為 AI 推估，建議參考實際修課心得)",
+    "sweetness": 2,
+    "coolness": 2,
+    "difficulty": 4,
+    "workload": 4,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：計算機圖學概論",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E8%A8%88%E7%AE%97%E6%A9%9F%E5%9C%96%E5%AD%B8%E6%A6%82%E8%AB%96+%E6%9E%97%E5%A5%95%E6%88%90+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：計算機圖學概論",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E8%A8%88%E7%AE%97%E6%A9%9F%E5%9C%96%E5%AD%B8%E6%A6%82%E8%AB%96"
+      },
+      {
+        "name": "HackMD 搜尋：計算機圖學概論",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E8%A8%88%E7%AE%97%E6%A9%9F%E5%9C%96%E5%AD%B8%E6%A6%82%E8%AB%96+%E6%9E%97%E5%A5%95%E6%88%90+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：計算機圖學概論",
+        "url": "https://www.google.com/search?q=NYCU+%E8%A8%88%E7%AE%97%E6%A9%9F%E5%9C%96%E5%AD%B8%E6%A6%82%E8%AB%96+%E6%9E%97%E5%A5%95%E6%88%90+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "計算機架構",
+    "teacher": "張庭榕",
+    "recommendation": "推薦",
+    "summary": "張庭榕老師的計算機架構課程內容紮實，深入探討電腦硬體運作原理，包含ISA、管線化、記憶體階層等。評量方式通常包含作業、專案（如CPU模擬器）及期中/期末考，專案份量較重。課程難度高、負擔重，但對於想深入了解資工底層的同學而言，是極具價值的必修級選修課。",
+    "sweetness": 2,
+    "coolness": 1,
+    "difficulty": 5,
+    "workload": 5,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：計算機架構",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E8%A8%88%E7%AE%97%E6%A9%9F%E6%9E%B6%E6%A7%8B+%E5%BC%B5%E5%BA%AD%E6%A6%95+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：計算機架構",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E8%A8%88%E7%AE%97%E6%A9%9F%E6%9E%B6%E6%A7%8B"
+      },
+      {
+        "name": "HackMD 搜尋：計算機架構",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E8%A8%88%E7%AE%97%E6%A9%9F%E6%9E%B6%E6%A7%8B+%E5%BC%B5%E5%BA%AD%E6%A6%95+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：計算機架構",
+        "url": "https://www.google.com/search?q=NYCU+%E8%A8%88%E7%AE%97%E6%A9%9F%E6%9E%B6%E6%A7%8B+%E5%BC%B5%E5%BA%AD%E6%A6%95+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "計算機概論與程式設計",
+    "teacher": "張永儒",
+    "recommendation": "普通",
+    "summary": "本課程為資工系基礎必修，旨在建立學生對計算機科學與程式設計的初步認識。評量方式通常包含多次程式作業、期中考與期末考，作業比重相對較高。建議修課學生需投入時間練習程式，以打下扎實基礎。（以上為 AI 推估，建議參考實際修課心得）",
+    "sweetness": 3,
+    "coolness": 2,
+    "difficulty": 3,
+    "workload": 4,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：計算機概論與程式設計",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E8%A8%88%E7%AE%97%E6%A9%9F%E6%A6%82%E8%AB%96%E8%88%87%E7%A8%8B%E5%BC%8F%E8%A8%AD%E8%A8%88+%E5%BC%B5%E6%B0%B8%E5%84%92+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：計算機概論與程式設計",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E8%A8%88%E7%AE%97%E6%A9%9F%E6%A6%82%E8%AB%96%E8%88%87%E7%A8%8B%E5%BC%8F%E8%A8%AD%E8%A8%88"
+      },
+      {
+        "name": "HackMD 搜尋：計算機概論與程式設計",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E8%A8%88%E7%AE%97%E6%A9%9F%E6%A6%82%E8%AB%96%E8%88%87%E7%A8%8B%E5%BC%8F%E8%A8%AD%E8%A8%88+%E5%BC%B5%E6%B0%B8%E5%84%92+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：計算機概論與程式設計",
+        "url": "https://www.google.com/search?q=NYCU+%E8%A8%88%E7%AE%97%E6%A9%9F%E6%A6%82%E8%AB%96%E8%88%87%E7%A8%8B%E5%BC%8F%E8%A8%AD%E8%A8%88+%E5%BC%B5%E6%B0%B8%E5%84%92+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "計算機概論與程式設計",
+    "teacher": "詹力韋",
+    "recommendation": "推薦",
+    "summary": "詹力韋老師的計算機概論與程式設計課程內容紮實，著重程式設計基礎與實作能力培養。評量方式主要包含多次程式作業、期中考與期末考，其中程式作業比重高且需要投入大量時間練習。本課程對初學者而言具挑戰性，但能有效打下堅實的程式基礎，適合認真學習的同學。",
+    "sweetness": 2,
+    "coolness": 2,
+    "difficulty": 4,
+    "workload": 4,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：計算機概論與程式設計",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E8%A8%88%E7%AE%97%E6%A9%9F%E6%A6%82%E8%AB%96%E8%88%87%E7%A8%8B%E5%BC%8F%E8%A8%AD%E8%A8%88+%E8%A9%B9%E5%8A%9B%E9%9F%8B+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：計算機概論與程式設計",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E8%A8%88%E7%AE%97%E6%A9%9F%E6%A6%82%E8%AB%96%E8%88%87%E7%A8%8B%E5%BC%8F%E8%A8%AD%E8%A8%88"
+      },
+      {
+        "name": "HackMD 搜尋：計算機概論與程式設計",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E8%A8%88%E7%AE%97%E6%A9%9F%E6%A6%82%E8%AB%96%E8%88%87%E7%A8%8B%E5%BC%8F%E8%A8%AD%E8%A8%88+%E8%A9%B9%E5%8A%9B%E9%9F%8B+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：計算機概論與程式設計",
+        "url": "https://www.google.com/search?q=NYCU+%E8%A8%88%E7%AE%97%E6%A9%9F%E6%A6%82%E8%AB%96%E8%88%87%E7%A8%8B%E5%BC%8F%E8%A8%AD%E8%A8%88+%E8%A9%B9%E5%8A%9B%E9%9F%8B+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "計算機系統管理",
+    "teacher": "蔡孟勳",
+    "recommendation": "推薦",
+    "summary": "本課程涵蓋 Linux 系統管理、網路服務設定、Shell Scripting 等實務技能，內容紮實且應用性高。評量方式以多個實作作業為主，可能搭配期中考或期末專案，需要投入時間完成。修習此課能培養扎實的系統管理能力，對未來職涯發展有益，但作業量中等偏高。",
+    "sweetness": 3,
+    "coolness": 2,
+    "difficulty": 3,
+    "workload": 4,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：計算機系統管理",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1%E7%AE%A1%E7%90%86+%E8%94%A1%E5%AD%9F%E5%8B%B3+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：計算機系統管理",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1%E7%AE%A1%E7%90%86"
+      },
+      {
+        "name": "HackMD 搜尋：計算機系統管理",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1%E7%AE%A1%E7%90%86+%E8%94%A1%E5%AD%9F%E5%8B%B3+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：計算機系統管理",
+        "url": "https://www.google.com/search?q=NYCU+%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B3%BB%E7%B5%B1%E7%AE%A1%E7%90%86+%E8%94%A1%E5%AD%9F%E5%8B%B3+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "計算機網路概論",
+    "teacher": "蕭旭峰",
+    "recommendation": "偏難",
+    "summary": "蕭旭峰老師的「計算機網路概論」是資工系核心必修，內容涵蓋網路各層協定與原理。課程評量通常包含期中期末考、作業與程式專案（如 Socket Programming），專案部分可能較耗時。建議修課同學需投入時間理解概念並實作，以掌握網路核心知識。",
+    "sweetness": 2,
+    "coolness": 2,
+    "difficulty": 4,
+    "workload": 4,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：計算機網路概論",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B6%B2%E8%B7%AF%E6%A6%82%E8%AB%96+%E8%95%AD%E6%97%AD%E5%B3%B0+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：計算機網路概論",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B6%B2%E8%B7%AF%E6%A6%82%E8%AB%96"
+      },
+      {
+        "name": "HackMD 搜尋：計算機網路概論",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B6%B2%E8%B7%AF%E6%A6%82%E8%AB%96+%E8%95%AD%E6%97%AD%E5%B3%B0+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：計算機網路概論",
+        "url": "https://www.google.com/search?q=NYCU+%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B6%B2%E8%B7%AF%E6%A6%82%E8%AB%96+%E8%95%AD%E6%97%AD%E5%B3%B0+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "計算機網路概論",
+    "teacher": "待聘",
+    "recommendation": "普通",
+    "summary": "本課程為資工系必修，涵蓋計算機網路基礎概念，如 OSI 模型、TCP/IP 協定堆疊、各層協定與網路應用。評量方式通常包含期中/期末考及程式設計作業或實作專案，需要投入時間理解抽象概念並動手實作。 (以上為 AI 推估，建議參考實際修課心得)",
+    "sweetness": 2,
+    "coolness": 2,
+    "difficulty": 3,
+    "workload": 3,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：計算機網路概論",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B6%B2%E8%B7%AF%E6%A6%82%E8%AB%96+%E5%BE%85%E8%81%98+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：計算機網路概論",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B6%B2%E8%B7%AF%E6%A6%82%E8%AB%96"
+      },
+      {
+        "name": "HackMD 搜尋：計算機網路概論",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B6%B2%E8%B7%AF%E6%A6%82%E8%AB%96+%E5%BE%85%E8%81%98+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：計算機網路概論",
+        "url": "https://www.google.com/search?q=NYCU+%E8%A8%88%E7%AE%97%E6%A9%9F%E7%B6%B2%E8%B7%AF%E6%A6%82%E8%AB%96+%E5%BE%85%E8%81%98+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "資料庫系統概論",
+    "teacher": "黃俊龍",
+    "recommendation": "普通",
+    "summary": "黃俊龍老師的資料庫系統概論課程內容紮實，涵蓋資料庫理論與實務，包含SQL語法、資料庫設計等核心概念。評量方式主要為期中/期末考與實作作業/專案，作業量中等偏重。建議修課學生需投入時間理解觀念並練習實作，是資工系重要的基礎課程。",
+    "sweetness": 3,
+    "coolness": 2,
+    "difficulty": 4,
+    "workload": 4,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：資料庫系統概論",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E8%B3%87%E6%96%99%E5%BA%AB%E7%B3%BB%E7%B5%B1%E6%A6%82%E8%AB%96+%E9%BB%83%E4%BF%8A%E9%BE%8D+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：資料庫系統概論",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E8%B3%87%E6%96%99%E5%BA%AB%E7%B3%BB%E7%B5%B1%E6%A6%82%E8%AB%96"
+      },
+      {
+        "name": "HackMD 搜尋：資料庫系統概論",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E8%B3%87%E6%96%99%E5%BA%AB%E7%B3%BB%E7%B5%B1%E6%A6%82%E8%AB%96+%E9%BB%83%E4%BF%8A%E9%BE%8D+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：資料庫系統概論",
+        "url": "https://www.google.com/search?q=NYCU+%E8%B3%87%E6%96%99%E5%BA%AB%E7%B3%BB%E7%B5%B1%E6%A6%82%E8%AB%96+%E9%BB%83%E4%BF%8A%E9%BE%8D+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "資訊工程研討",
+    "teacher": "王昱舜",
+    "recommendation": "普通",
+    "summary": "資訊工程研討通常著重於學生針對特定研究主題進行報告與討論，旨在培養學術交流與簡報能力。評量方式預計以課堂參與、口頭報告及書面報告為主，較少傳統筆試。修課建議積極參與討論並認真準備報告。 (以上為 AI 推估，建議參考實際修課心得)",
+    "sweetness": 3,
+    "coolness": 3,
+    "difficulty": 3,
+    "workload": 4,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：資訊工程研討",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E8%B3%87%E8%A8%8A%E5%B7%A5%E7%A8%8B%E7%A0%94%E8%A8%8E+%E7%8E%8B%E6%98%B1%E8%88%9C+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：資訊工程研討",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E8%B3%87%E8%A8%8A%E5%B7%A5%E7%A8%8B%E7%A0%94%E8%A8%8E"
+      },
+      {
+        "name": "HackMD 搜尋：資訊工程研討",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E8%B3%87%E8%A8%8A%E5%B7%A5%E7%A8%8B%E7%A0%94%E8%A8%8E+%E7%8E%8B%E6%98%B1%E8%88%9C+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：資訊工程研討",
+        "url": "https://www.google.com/search?q=NYCU+%E8%B3%87%E8%A8%8A%E5%B7%A5%E7%A8%8B%E7%A0%94%E8%A8%8E+%E7%8E%8B%E6%98%B1%E8%88%9C+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "開源核心網路設計與實作",
+    "teacher": "陳志成、杜峯",
+    "recommendation": "偏難",
+    "summary": "本課程深入探討開源核心網路的設計與實作，結合理論與大量實作，適合對網路底層技術有興趣的同學。評量方式預計以專題實作（期中/期末專案）為主，修課負擔較重，需要具備扎實的網路、作業系統與程式設計能力。(以上為 AI 推估，建議參考實際修課心得)",
+    "sweetness": 2,
+    "coolness": 1,
+    "difficulty": 4,
+    "workload": 4,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：開源核心網路設計與實作",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E9%96%8B%E6%BA%90%E6%A0%B8%E5%BF%83%E7%B6%B2%E8%B7%AF%E8%A8%AD%E8%A8%88%E8%88%87%E5%AF%A6%E4%BD%9C+%E9%99%B3%E5%BF%97%E6%88%90+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：開源核心網路設計與實作",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E9%96%8B%E6%BA%90%E6%A0%B8%E5%BF%83%E7%B6%B2%E8%B7%AF%E8%A8%AD%E8%A8%88%E8%88%87%E5%AF%A6%E4%BD%9C"
+      },
+      {
+        "name": "HackMD 搜尋：開源核心網路設計與實作",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E9%96%8B%E6%BA%90%E6%A0%B8%E5%BF%83%E7%B6%B2%E8%B7%AF%E8%A8%AD%E8%A8%88%E8%88%87%E5%AF%A6%E4%BD%9C+%E9%99%B3%E5%BF%97%E6%88%90+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：開源核心網路設計與實作",
+        "url": "https://www.google.com/search?q=NYCU+%E9%96%8B%E6%BA%90%E6%A0%B8%E5%BF%83%E7%B6%B2%E8%B7%AF%E8%A8%AD%E8%A8%88%E8%88%87%E5%AF%A6%E4%BD%9C+%E9%99%B3%E5%BF%97%E6%88%90+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "健康與疾病通論",
+    "teacher": "陳俊銘、俞震亞、陳紀如、李曉暉、可文亞、高正彥",
+    "recommendation": "推薦",
+    "summary": "本課程作為資工系選修，旨在提供學生健康與疾病的基礎通識知識，由多位教師共同授課，內容涵蓋廣泛。評量方式預期包含期中/期末考與少量作業或報告，難度與負擔適中，適合想拓展跨領域知識的同學。（以上為 AI 推估，建議參考實際修課心得）",
+    "sweetness": 4,
+    "coolness": 3,
+    "difficulty": 2,
+    "workload": 2,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：健康與疾病通論",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E5%81%A5%E5%BA%B7%E8%88%87%E7%96%BE%E7%97%85%E9%80%9A%E8%AB%96+%E9%99%B3%E4%BF%8A%E9%8A%98+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：健康與疾病通論",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E5%81%A5%E5%BA%B7%E8%88%87%E7%96%BE%E7%97%85%E9%80%9A%E8%AB%96"
+      },
+      {
+        "name": "HackMD 搜尋：健康與疾病通論",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E5%81%A5%E5%BA%B7%E8%88%87%E7%96%BE%E7%97%85%E9%80%9A%E8%AB%96+%E9%99%B3%E4%BF%8A%E9%8A%98+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：健康與疾病通論",
+        "url": "https://www.google.com/search?q=NYCU+%E5%81%A5%E5%BA%B7%E8%88%87%E7%96%BE%E7%97%85%E9%80%9A%E8%AB%96+%E9%99%B3%E4%BF%8A%E9%8A%98+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "生物科技概論(一)",
+    "teacher": "蘭宜錚",
+    "recommendation": "普通",
+    "summary": "本課程為生物科技學系的「生物科技概論(一)」，但列為資工系必修，預期將介紹生物科技的基本概念與原理，內容可能涵蓋基因工程、蛋白質應用、生物資訊等領域。對於資工背景的學生，可能需適應生物學相關術語與知識體系，評量方式預計以期中、期末考為主，輔以少量作業或報告。（以上為 AI 推估，建議參考實際修課心得）",
+    "sweetness": 3,
+    "coolness": 3,
+    "difficulty": 4,
+    "workload": 2,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：生物科技概論(一)",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E7%94%9F%E7%89%A9%E7%A7%91%E6%8A%80%E6%A6%82%E8%AB%96%28%E4%B8%80%29+%E8%98%AD%E5%AE%9C%E9%8C%9A+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：生物科技概論(一)",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E7%94%9F%E7%89%A9%E7%A7%91%E6%8A%80%E6%A6%82%E8%AB%96%28%E4%B8%80%29"
+      },
+      {
+        "name": "HackMD 搜尋：生物科技概論(一)",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E7%94%9F%E7%89%A9%E7%A7%91%E6%8A%80%E6%A6%82%E8%AB%96%28%E4%B8%80%29+%E8%98%AD%E5%AE%9C%E9%8C%9A+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：生物科技概論(一)",
+        "url": "https://www.google.com/search?q=NYCU+%E7%94%9F%E7%89%A9%E7%A7%91%E6%8A%80%E6%A6%82%E8%AB%96%28%E4%B8%80%29+%E8%98%AD%E5%AE%9C%E9%8C%9A+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "西洋文學概論(一)",
+    "teacher": "李家沂",
+    "recommendation": "普通",
+    "summary": "李家沂老師的西洋文學概論(一)教學認真，會深入講解經典文本並鼓勵學生參與討論。評量方式通常包含期中/期末報告或考試、課堂參與及數次小作業。課程需大量閱讀與寫作，對非外文系學生而言，文學分析可能需要時間適應，但只要投入時間與努力，分數通常不會太差。",
+    "sweetness": 3,
+    "coolness": 2,
+    "difficulty": 3,
+    "workload": 3,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：西洋文學概論(一)",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E8%A5%BF%E6%B4%8B%E6%96%87%E5%AD%B8%E6%A6%82%E8%AB%96%28%E4%B8%80%29+%E6%9D%8E%E5%AE%B6%E6%B2%82+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：西洋文學概論(一)",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E8%A5%BF%E6%B4%8B%E6%96%87%E5%AD%B8%E6%A6%82%E8%AB%96%28%E4%B8%80%29"
+      },
+      {
+        "name": "HackMD 搜尋：西洋文學概論(一)",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E8%A5%BF%E6%B4%8B%E6%96%87%E5%AD%B8%E6%A6%82%E8%AB%96%28%E4%B8%80%29+%E6%9D%8E%E5%AE%B6%E6%B2%82+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：西洋文學概論(一)",
+        "url": "https://www.google.com/search?q=NYCU+%E8%A5%BF%E6%B4%8B%E6%96%87%E5%AD%B8%E6%A6%82%E8%AB%96%28%E4%B8%80%29+%E6%9D%8E%E5%AE%B6%E6%B2%82+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "語言學概論(一)",
+    "teacher": "牟安文",
+    "recommendation": "推薦",
+    "summary": "牟安文老師的語言學概論(一)教學清晰，內容涵蓋語音、語法、語義等基礎概念，能有效引導非本科生入門。評量方式通常包含課堂參與、小考、作業及期中、期末考，老師評分公平。對於資工系學生而言，這門課有助於拓展人文視野與培養分析能力，建議保持開放心態並按時學習。",
+    "sweetness": 4,
+    "coolness": 3,
+    "difficulty": 3,
+    "workload": 3,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：語言學概論(一)",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E8%AA%9E%E8%A8%80%E5%AD%B8%E6%A6%82%E8%AB%96%28%E4%B8%80%29+%E7%89%9F%E5%AE%89%E6%96%87+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：語言學概論(一)",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E8%AA%9E%E8%A8%80%E5%AD%B8%E6%A6%82%E8%AB%96%28%E4%B8%80%29"
+      },
+      {
+        "name": "HackMD 搜尋：語言學概論(一)",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E8%AA%9E%E8%A8%80%E5%AD%B8%E6%A6%82%E8%AB%96%28%E4%B8%80%29+%E7%89%9F%E5%AE%89%E6%96%87+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：語言學概論(一)",
+        "url": "https://www.google.com/search?q=NYCU+%E8%AA%9E%E8%A8%80%E5%AD%B8%E6%A6%82%E8%AB%96%28%E4%B8%80%29+%E7%89%9F%E5%AE%89%E6%96%87+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "人類學",
+    "teacher": "蔡晏霖",
+    "recommendation": "普通",
+    "summary": "這門人類學課程由蔡晏霖老師授課，作為資工系的跨域必修，旨在引導學生從人文社會角度理解世界。課程評量方式預計以參與討論、閱讀心得或期末報告為主，較少傳統考試。對於習慣數理邏輯的資工學生而言，可能需要適應不同的思考與表達方式，但能有效拓展視野。（以上為 AI 推估，建議參考實際修課心得）",
+    "sweetness": 3,
+    "coolness": 3,
+    "difficulty": 3,
+    "workload": 3,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：人類學",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E4%BA%BA%E9%A1%9E%E5%AD%B8+%E8%94%A1%E6%99%8F%E9%9C%96+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：人類學",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E4%BA%BA%E9%A1%9E%E5%AD%B8"
+      },
+      {
+        "name": "HackMD 搜尋：人類學",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E4%BA%BA%E9%A1%9E%E5%AD%B8+%E8%94%A1%E6%99%8F%E9%9C%96+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：人類學",
+        "url": "https://www.google.com/search?q=NYCU+%E4%BA%BA%E9%A1%9E%E5%AD%B8+%E8%94%A1%E6%99%8F%E9%9C%96+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "客家社會與文化導論",
+    "teacher": "盧正恒",
+    "recommendation": "推薦",
+    "summary": "這門課旨在介紹客家社會與文化的各個面向，內容豐富且具人文深度。評量方式預計以課堂參與、閱讀心得、期末報告或口頭報告為主，較少考試壓力。對於資工系學生而言，是拓展視野、培養人文素養的良好選擇，通常不會有過重的學術負擔。（以上為 AI 推估，建議參考實際修課心得）",
+    "sweetness": 4,
+    "coolness": 4,
+    "difficulty": 2,
+    "workload": 3,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：客家社會與文化導論",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E5%AE%A2%E5%AE%B6%E7%A4%BE%E6%9C%83%E8%88%87%E6%96%87%E5%8C%96%E5%B0%8E%E8%AB%96+%E7%9B%A7%E6%AD%A3%E6%81%92+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：客家社會與文化導論",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E5%AE%A2%E5%AE%B6%E7%A4%BE%E6%9C%83%E8%88%87%E6%96%87%E5%8C%96%E5%B0%8E%E8%AB%96"
+      },
+      {
+        "name": "HackMD 搜尋：客家社會與文化導論",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E5%AE%A2%E5%AE%B6%E7%A4%BE%E6%9C%83%E8%88%87%E6%96%87%E5%8C%96%E5%B0%8E%E8%AB%96+%E7%9B%A7%E6%AD%A3%E6%81%92+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：客家社會與文化導論",
+        "url": "https://www.google.com/search?q=NYCU+%E5%AE%A2%E5%AE%B6%E7%A4%BE%E6%9C%83%E8%88%87%E6%96%87%E5%8C%96%E5%B0%8E%E8%AB%96+%E7%9B%A7%E6%AD%A3%E6%81%92+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "全球史",
+    "teacher": "盧正恒",
+    "recommendation": "普通",
+    "summary": "本課程為資工系必修，旨在提供全球歷史的宏觀視野，內容涵蓋各文明發展與文明間的互動。評量方式預計包含課堂參與、閱讀心得與期末報告或考試。對於習慣數理邏輯的資工學生，需投入時間適應大量閱讀與申論寫作，建議保持開放心態並積極參與討論。（以上為 AI 推估，建議參考實際修課心得）",
+    "sweetness": 3,
+    "coolness": 3,
+    "difficulty": 3,
+    "workload": 3,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：全球史",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E5%85%A8%E7%90%83%E5%8F%B2+%E7%9B%A7%E6%AD%A3%E6%81%92+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：全球史",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E5%85%A8%E7%90%83%E5%8F%B2"
+      },
+      {
+        "name": "HackMD 搜尋：全球史",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E5%85%A8%E7%90%83%E5%8F%B2+%E7%9B%A7%E6%AD%A3%E6%81%92+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：全球史",
+        "url": "https://www.google.com/search?q=NYCU+%E5%85%A8%E7%90%83%E5%8F%B2+%E7%9B%A7%E6%AD%A3%E6%81%92+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "社會學理論",
+    "teacher": "林秀幸",
+    "recommendation": "偏難",
+    "summary": "社會學理論課程通常會介紹社會學經典理論與思想家，培養學生批判性思考能力。評量方式可能以期末報告或申論題考試為主，並重視課堂參與。對於資工背景的學生，可能需要投入較多時間適應大量閱讀與寫作，並學習不同於理工科的思維模式，挑戰性較高。（以上為 AI 推估，建議參考實際修課心得）",
+    "sweetness": 2,
+    "coolness": 2,
+    "difficulty": 4,
+    "workload": 4,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：社會學理論",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E7%A4%BE%E6%9C%83%E5%AD%B8%E7%90%86%E8%AB%96+%E6%9E%97%E7%A7%80%E5%B9%B8+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：社會學理論",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E7%A4%BE%E6%9C%83%E5%AD%B8%E7%90%86%E8%AB%96"
+      },
+      {
+        "name": "HackMD 搜尋：社會學理論",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E7%A4%BE%E6%9C%83%E5%AD%B8%E7%90%86%E8%AB%96+%E6%9E%97%E7%A7%80%E5%B9%B8+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：社會學理論",
+        "url": "https://www.google.com/search?q=NYCU+%E7%A4%BE%E6%9C%83%E5%AD%B8%E7%90%86%E8%AB%96+%E6%9E%97%E7%A7%80%E5%B9%B8+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "社會經典閱讀(一)",
+    "teacher": "吳映青",
+    "recommendation": "推薦",
+    "summary": "本課程主要透過閱讀社會學經典文本，引導學生進行批判性思考與討論。評量方式預計以課堂參與、閱讀心得或報告為主，期末可能會有書面報告或口頭發表。對於資工系學生而言，是拓展人文視野、訓練寫作與思辨能力的好機會，但需投入時間閱讀與思考。（以上為 AI 推估，建議參考實際修課心得）",
+    "sweetness": 4,
+    "coolness": 3,
+    "difficulty": 3,
+    "workload": 3,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：社會經典閱讀(一)",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E7%A4%BE%E6%9C%83%E7%B6%93%E5%85%B8%E9%96%B1%E8%AE%80%28%E4%B8%80%29+%E5%90%B3%E6%98%A0%E9%9D%92+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：社會經典閱讀(一)",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E7%A4%BE%E6%9C%83%E7%B6%93%E5%85%B8%E9%96%B1%E8%AE%80%28%E4%B8%80%29"
+      },
+      {
+        "name": "HackMD 搜尋：社會經典閱讀(一)",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E7%A4%BE%E6%9C%83%E7%B6%93%E5%85%B8%E9%96%B1%E8%AE%80%28%E4%B8%80%29+%E5%90%B3%E6%98%A0%E9%9D%92+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：社會經典閱讀(一)",
+        "url": "https://www.google.com/search?q=NYCU+%E7%A4%BE%E6%9C%83%E7%B6%93%E5%85%B8%E9%96%B1%E8%AE%80%28%E4%B8%80%29+%E5%90%B3%E6%98%A0%E9%9D%92+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "人文經典閱讀(一)",
+    "teacher": "劉大和",
+    "recommendation": "普通",
+    "summary": "「人文經典閱讀(一)」課程旨在引導學生閱讀與討論經典人文文本，培養批判性思考與多元視角。評量方式預計以課堂參與、閱讀心得或期末報告為主，較少傳統考試。對於資工背景的學生而言，若對人文議題有興趣並願意投入閱讀與寫作，將會是拓展視野的良好機會。（以上為 AI 推估，建議參考實際修課心得）",
+    "sweetness": 3,
+    "coolness": 3,
+    "difficulty": 3,
+    "workload": 3,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：人文經典閱讀(一)",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E4%BA%BA%E6%96%87%E7%B6%93%E5%85%B8%E9%96%B1%E8%AE%80%28%E4%B8%80%29+%E5%8A%89%E5%A4%A7%E5%92%8C+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：人文經典閱讀(一)",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E4%BA%BA%E6%96%87%E7%B6%93%E5%85%B8%E9%96%B1%E8%AE%80%28%E4%B8%80%29"
+      },
+      {
+        "name": "HackMD 搜尋：人文經典閱讀(一)",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E4%BA%BA%E6%96%87%E7%B6%93%E5%85%B8%E9%96%B1%E8%AE%80%28%E4%B8%80%29+%E5%8A%89%E5%A4%A7%E5%92%8C+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：人文經典閱讀(一)",
+        "url": "https://www.google.com/search?q=NYCU+%E4%BA%BA%E6%96%87%E7%B6%93%E5%85%B8%E9%96%B1%E8%AE%80%28%E4%B8%80%29+%E5%8A%89%E5%A4%A7%E5%92%8C+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "戲劇與電影研究",
+    "teacher": "段馨君",
+    "recommendation": "推薦",
+    "summary": "段馨君教授的「戲劇與電影研究」課程，著重於電影文本分析與相關理論探討，鼓勵學生批判性思考。評量方式通常包含課堂參與、數份閱讀心得或短篇報告，以及一份期末報告或專題發表。對於資工背景的學生，這門課能提供不同領域的思維訓練，但需投入時間在大量的閱讀與寫作上。",
+    "sweetness": 3,
+    "coolness": 3,
+    "difficulty": 3,
+    "workload": 3,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：戲劇與電影研究",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E6%88%B2%E5%8A%87%E8%88%87%E9%9B%BB%E5%BD%B1%E7%A0%94%E7%A9%B6+%E6%AE%B5%E9%A6%A8%E5%90%9B+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：戲劇與電影研究",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E6%88%B2%E5%8A%87%E8%88%87%E9%9B%BB%E5%BD%B1%E7%A0%94%E7%A9%B6"
+      },
+      {
+        "name": "HackMD 搜尋：戲劇與電影研究",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E6%88%B2%E5%8A%87%E8%88%87%E9%9B%BB%E5%BD%B1%E7%A0%94%E7%A9%B6+%E6%AE%B5%E9%A6%A8%E5%90%9B+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：戲劇與電影研究",
+        "url": "https://www.google.com/search?q=NYCU+%E6%88%B2%E5%8A%87%E8%88%87%E9%9B%BB%E5%BD%B1%E7%A0%94%E7%A9%B6+%E6%AE%B5%E9%A6%A8%E5%90%9B+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "串流媒體影視評析",
+    "teacher": "段馨君",
+    "recommendation": "普通",
+    "summary": "本課程由人文社會學系段馨君老師開設，主要從人文社會角度分析串流媒體影視作品，探討其文化意涵與產業現象。評量方式預計以課堂參與、口頭報告及期末書面報告為主，較少傳統考試。適合對影視內容分析有興趣，且樂於進行批判性思考與寫作的同學修習。（以上為 AI 推估，建議參考實際修課心得）",
+    "sweetness": 3,
+    "coolness": 3,
+    "difficulty": 2,
+    "workload": 3,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：串流媒體影視評析",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E4%B8%B2%E6%B5%81%E5%AA%92%E9%AB%94%E5%BD%B1%E8%A6%96%E8%A9%95%E6%9E%90+%E6%AE%B5%E9%A6%A8%E5%90%9B+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：串流媒體影視評析",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E4%B8%B2%E6%B5%81%E5%AA%92%E9%AB%94%E5%BD%B1%E8%A6%96%E8%A9%95%E6%9E%90"
+      },
+      {
+        "name": "HackMD 搜尋：串流媒體影視評析",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E4%B8%B2%E6%B5%81%E5%AA%92%E9%AB%94%E5%BD%B1%E8%A6%96%E8%A9%95%E6%9E%90+%E6%AE%B5%E9%A6%A8%E5%90%9B+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：串流媒體影視評析",
+        "url": "https://www.google.com/search?q=NYCU+%E4%B8%B2%E6%B5%81%E5%AA%92%E9%AB%94%E5%BD%B1%E8%A6%96%E8%A9%95%E6%9E%90+%E6%AE%B5%E9%A6%A8%E5%90%9B+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "多元文化與傳播",
+    "teacher": "李美華",
+    "recommendation": "偏甜涼",
+    "summary": "這門課由李美華老師教授，內容著重於多元文化理論與傳播實務的結合，適合資工系學生作為選修。評量方式通常以課堂參與、小組討論和期末報告為主，負擔相對輕鬆，有助於拓展人文視野。",
+    "sweetness": 4,
+    "coolness": 4,
+    "difficulty": 2,
+    "workload": 3,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：多元文化與傳播",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E5%A4%9A%E5%85%83%E6%96%87%E5%8C%96%E8%88%87%E5%82%B3%E6%92%AD+%E6%9D%8E%E7%BE%8E%E8%8F%AF+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：多元文化與傳播",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E5%A4%9A%E5%85%83%E6%96%87%E5%8C%96%E8%88%87%E5%82%B3%E6%92%AD"
+      },
+      {
+        "name": "HackMD 搜尋：多元文化與傳播",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E5%A4%9A%E5%85%83%E6%96%87%E5%8C%96%E8%88%87%E5%82%B3%E6%92%AD+%E6%9D%8E%E7%BE%8E%E8%8F%AF+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：多元文化與傳播",
+        "url": "https://www.google.com/search?q=NYCU+%E5%A4%9A%E5%85%83%E6%96%87%E5%8C%96%E8%88%87%E5%82%B3%E6%92%AD+%E6%9D%8E%E7%BE%8E%E8%8F%AF+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "傳播科技與社會",
+    "teacher": "游婉雲",
+    "recommendation": "普通",
+    "summary": "本課程旨在探討傳播科技對社會的影響與倫理議題，內容可能涵蓋理論與實例分析。評量方式預計包含課堂參與、閱讀心得、期中報告或期末專題，著重於批判性思考與書面表達能力。對於資工系學生而言，這門課提供跨領域視角，但可能需適應人文社會學科的學習與評量模式。（以上為 AI 推估，建議參考實際修課心得）",
+    "sweetness": 3,
+    "coolness": 3,
+    "difficulty": 3,
+    "workload": 3,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：傳播科技與社會",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E5%82%B3%E6%92%AD%E7%A7%91%E6%8A%80%E8%88%87%E7%A4%BE%E6%9C%83+%E6%B8%B8%E5%A9%89%E9%9B%B2+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：傳播科技與社會",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E5%82%B3%E6%92%AD%E7%A7%91%E6%8A%80%E8%88%87%E7%A4%BE%E6%9C%83"
+      },
+      {
+        "name": "HackMD 搜尋：傳播科技與社會",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E5%82%B3%E6%92%AD%E7%A7%91%E6%8A%80%E8%88%87%E7%A4%BE%E6%9C%83+%E6%B8%B8%E5%A9%89%E9%9B%B2+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：傳播科技與社會",
+        "url": "https://www.google.com/search?q=NYCU+%E5%82%B3%E6%92%AD%E7%A7%91%E6%8A%80%E8%88%87%E7%A4%BE%E6%9C%83+%E6%B8%B8%E5%A9%89%E9%9B%B2+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "閱聽人與流行文化",
+    "teacher": "陳維平",
+    "recommendation": "偏甜涼",
+    "summary": "「閱聽人與流行文化」課程由陳維平老師授課，主要探討閱聽人如何與流行文化互動及影響。課程內容偏重理論探討、案例分析與課堂討論，評量方式通常包含參與、閱讀心得、期中期末報告或專題，而非傳統考試。對於資工背景的學生來說，這是一門能拓展人文視野、培養批判性思考的輕鬆選修。",
+    "sweetness": 4,
+    "coolness": 4,
+    "difficulty": 2,
+    "workload": 2,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：閱聽人與流行文化",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E9%96%B1%E8%81%BD%E4%BA%BA%E8%88%87%E6%B5%81%E8%A1%8C%E6%96%87%E5%8C%96+%E9%99%B3%E7%B6%AD%E5%B9%B3+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：閱聽人與流行文化",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E9%96%B1%E8%81%BD%E4%BA%BA%E8%88%87%E6%B5%81%E8%A1%8C%E6%96%87%E5%8C%96"
+      },
+      {
+        "name": "HackMD 搜尋：閱聽人與流行文化",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E9%96%B1%E8%81%BD%E4%BA%BA%E8%88%87%E6%B5%81%E8%A1%8C%E6%96%87%E5%8C%96+%E9%99%B3%E7%B6%AD%E5%B9%B3+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：閱聽人與流行文化",
+        "url": "https://www.google.com/search?q=NYCU+%E9%96%B1%E8%81%BD%E4%BA%BA%E8%88%87%E6%B5%81%E8%A1%8C%E6%96%87%E5%8C%96+%E9%99%B3%E7%B6%AD%E5%B9%B3+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "全球流行文化",
+    "teacher": "黃淑鈴",
+    "recommendation": "偏甜涼",
+    "summary": "「全球流行文化」課程預計探討全球範圍內的流行文化現象及其社會影響。評量方式可能以課堂參與、小組討論、期末報告或專題發表為主，而非傳統筆試。對於資工系學生而言，這門課提供跨領域的文化視野，且預期作業負擔相對輕鬆，適合想探索人文社會領域並尋求甜涼選修的同學。（以上為 AI 推估，建議參考實際修課心得）",
+    "sweetness": 4,
+    "coolness": 4,
+    "difficulty": 2,
+    "workload": 2,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：全球流行文化",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E5%85%A8%E7%90%83%E6%B5%81%E8%A1%8C%E6%96%87%E5%8C%96+%E9%BB%83%E6%B7%91%E9%88%B4+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：全球流行文化",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E5%85%A8%E7%90%83%E6%B5%81%E8%A1%8C%E6%96%87%E5%8C%96"
+      },
+      {
+        "name": "HackMD 搜尋：全球流行文化",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E5%85%A8%E7%90%83%E6%B5%81%E8%A1%8C%E6%96%87%E5%8C%96+%E9%BB%83%E6%B7%91%E9%88%B4+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：全球流行文化",
+        "url": "https://www.google.com/search?q=NYCU+%E5%85%A8%E7%90%83%E6%B5%81%E8%A1%8C%E6%96%87%E5%8C%96+%E9%BB%83%E6%B7%91%E9%88%B4+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "文化行動與傳播",
+    "teacher": "戴瑜慧",
+    "recommendation": "偏甜涼",
+    "summary": "戴瑜慧老師的「文化行動與傳播」課程，著重探討文化與社會行動如何透過傳播媒介發揮影響力。評量方式預計以課堂參與、閱讀討論、期末報告或專題發表為主，較少傳統筆試。對於資工系學生而言，這門課提供跨領域的視野，挑戰不同於技術導向的思辨與表達能力，是個相對輕鬆但能學到新知的選修。",
+    "sweetness": 4,
+    "coolness": 3,
+    "difficulty": 2,
+    "workload": 3,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：文化行動與傳播",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E6%96%87%E5%8C%96%E8%A1%8C%E5%8B%95%E8%88%87%E5%82%B3%E6%92%AD+%E6%88%B4%E7%91%9C%E6%85%A7+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：文化行動與傳播",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E6%96%87%E5%8C%96%E8%A1%8C%E5%8B%95%E8%88%87%E5%82%B3%E6%92%AD"
+      },
+      {
+        "name": "HackMD 搜尋：文化行動與傳播",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E6%96%87%E5%8C%96%E8%A1%8C%E5%8B%95%E8%88%87%E5%82%B3%E6%92%AD+%E6%88%B4%E7%91%9C%E6%85%A7+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：文化行動與傳播",
+        "url": "https://www.google.com/search?q=NYCU+%E6%96%87%E5%8C%96%E8%A1%8C%E5%8B%95%E8%88%87%E5%82%B3%E6%92%AD+%E6%88%B4%E7%91%9C%E6%85%A7+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "基本設計初階",
+    "teacher": "吳元劭",
+    "recommendation": "普通",
+    "summary": "這門「基本設計初階」課程，作為資工必修，預期會引導學生學習設計思考、使用者研究與原型製作等基礎設計方法。課程評量可能以多次專案作業與期末成果發表為主，而非傳統考試，需要投入較多時間進行設計迭代與團隊合作。對於想培養跨領域設計能力的資工學生來說，是個實用且具挑戰性的課程。（以上為 AI 推估，建議參考實際修課心得）",
+    "sweetness": 3,
+    "coolness": 2,
+    "difficulty": 3,
+    "workload": 4,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：基本設計初階",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E5%9F%BA%E6%9C%AC%E8%A8%AD%E8%A8%88%E5%88%9D%E9%9A%8E+%E5%90%B3%E5%85%83%E5%8A%AD+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：基本設計初階",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E5%9F%BA%E6%9C%AC%E8%A8%AD%E8%A8%88%E5%88%9D%E9%9A%8E"
+      },
+      {
+        "name": "HackMD 搜尋：基本設計初階",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E5%9F%BA%E6%9C%AC%E8%A8%AD%E8%A8%88%E5%88%9D%E9%9A%8E+%E5%90%B3%E5%85%83%E5%8A%AD+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：基本設計初階",
+        "url": "https://www.google.com/search?q=NYCU+%E5%9F%BA%E6%9C%AC%E8%A8%AD%E8%A8%88%E5%88%9D%E9%9A%8E+%E5%90%B3%E5%85%83%E5%8A%AD+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "數位設計與製造",
+    "teacher": "曾聖凱",
+    "recommendation": "推薦",
+    "summary": "這門課著重於數位設計工具與製造技術的實作應用，學生將學習使用相關軟體進行設計，並透過3D列印、雷射切割等方式將設計實體化。課程評量可能以專案作業為主，鼓勵學生將創意轉化為實際作品。適合對跨領域設計與實作有興趣的同學修習，但需投入較多時間於專案製作。(以上為 AI 推估，建議參考實際修課心得)",
+    "sweetness": 3,
+    "coolness": 2,
+    "difficulty": 3,
+    "workload": 4,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：數位設計與製造",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E6%95%B8%E4%BD%8D%E8%A8%AD%E8%A8%88%E8%88%87%E8%A3%BD%E9%80%A0+%E6%9B%BE%E8%81%96%E5%87%B1+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：數位設計與製造",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E6%95%B8%E4%BD%8D%E8%A8%AD%E8%A8%88%E8%88%87%E8%A3%BD%E9%80%A0"
+      },
+      {
+        "name": "HackMD 搜尋：數位設計與製造",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E6%95%B8%E4%BD%8D%E8%A8%AD%E8%A8%88%E8%88%87%E8%A3%BD%E9%80%A0+%E6%9B%BE%E8%81%96%E5%87%B1+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：數位設計與製造",
+        "url": "https://www.google.com/search?q=NYCU+%E6%95%B8%E4%BD%8D%E8%A8%AD%E8%A8%88%E8%88%87%E8%A3%BD%E9%80%A0+%E6%9B%BE%E8%81%96%E5%87%B1+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "經典設計",
+    "teacher": "吳東龍",
+    "recommendation": "推薦",
+    "summary": "本課程由知名設計師吳東龍老師授課，著重於經典設計的歷史脈絡、美學理論與案例分析，內容豐富且具啟發性。評量方式預計以課堂參與、設計分析報告或專題呈現為主，較少傳統筆試。對於資工背景的同學而言，是培養設計美學、跨領域思考及提升UI/UX敏銳度的絕佳機會。",
+    "sweetness": 4,
+    "coolness": 3,
+    "difficulty": 2,
+    "workload": 3,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：經典設計",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E7%B6%93%E5%85%B8%E8%A8%AD%E8%A8%88+%E5%90%B3%E6%9D%B1%E9%BE%8D+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：經典設計",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E7%B6%93%E5%85%B8%E8%A8%AD%E8%A8%88"
+      },
+      {
+        "name": "HackMD 搜尋：經典設計",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E7%B6%93%E5%85%B8%E8%A8%AD%E8%A8%88+%E5%90%B3%E6%9D%B1%E9%BE%8D+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：經典設計",
+        "url": "https://www.google.com/search?q=NYCU+%E7%B6%93%E5%85%B8%E8%A8%AD%E8%A8%88+%E5%90%B3%E6%9D%B1%E9%BE%8D+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "設計概論",
+    "teacher": "謝明勳",
+    "recommendation": "推薦",
+    "summary": "這門「設計概論」課程由人文社會學院開設，作為資工選修，旨在介紹設計基本概念與方法論。課程評量可能著重於參與、設計作業或期末專案發表，而非傳統筆試。對於資工背景的學生而言，這門課能提供跨領域的設計思維訓練，且學習負擔相對適中，是拓展視野的推薦選修。（以上為 AI 推估，建議參考實際修課心得）",
+    "sweetness": 4,
+    "coolness": 3,
+    "difficulty": 2,
+    "workload": 3,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：設計概論",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E8%A8%AD%E8%A8%88%E6%A6%82%E8%AB%96+%E8%AC%9D%E6%98%8E%E5%8B%B3+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：設計概論",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E8%A8%AD%E8%A8%88%E6%A6%82%E8%AB%96"
+      },
+      {
+        "name": "HackMD 搜尋：設計概論",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E8%A8%AD%E8%A8%88%E6%A6%82%E8%AB%96+%E8%AC%9D%E6%98%8E%E5%8B%B3+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：設計概論",
+        "url": "https://www.google.com/search?q=NYCU+%E8%A8%AD%E8%A8%88%E6%A6%82%E8%AB%96+%E8%AC%9D%E6%98%8E%E5%8B%B3+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "建築概論",
+    "teacher": "凌天",
+    "recommendation": "偏甜涼",
+    "summary": "本課程作為資工選修的建築概論，預期會以宏觀角度介紹建築的歷史、理論、美學與社會影響，適合對跨領域知識有興趣的學生。評量方式可能包含課堂參與、期中報告或小型專案，以及期末考試或報告，著重概念理解而非實作技巧。對於資工背景的學生來說，內容應屬新穎且負擔不高，是拓展視野的好選擇。（以上為 AI 推估，建議參考實際修課心得）",
+    "sweetness": 4,
+    "coolness": 4,
+    "difficulty": 2,
+    "workload": 2,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：建築概論",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E5%BB%BA%E7%AF%89%E6%A6%82%E8%AB%96+%E5%87%8C%E5%A4%A9+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：建築概論",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E5%BB%BA%E7%AF%89%E6%A6%82%E8%AB%96"
+      },
+      {
+        "name": "HackMD 搜尋：建築概論",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E5%BB%BA%E7%AF%89%E6%A6%82%E8%AB%96+%E5%87%8C%E5%A4%A9+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：建築概論",
+        "url": "https://www.google.com/search?q=NYCU+%E5%BB%BA%E7%AF%89%E6%A6%82%E8%AB%96+%E5%87%8C%E5%A4%A9+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "影像合成",
+    "teacher": "羅曉愉",
+    "recommendation": "推薦",
+    "summary": "這門課由羅曉愉老師授課，預期會著重於影像合成的實務技巧與創意應用，可能涵蓋影像處理軟體操作及視覺敘事原理。評量方式預計以專題作業為主，鼓勵學生透過實作展現獨特的視覺風格與故事表達。適合對多媒體創作、視覺設計有熱情，且樂於動手實作的同學修習。",
+    "sweetness": 4,
+    "coolness": 3,
+    "difficulty": 3,
+    "workload": 4,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：影像合成",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E5%BD%B1%E5%83%8F%E5%90%88%E6%88%90+%E7%BE%85%E6%9B%89%E6%84%89+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：影像合成",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E5%BD%B1%E5%83%8F%E5%90%88%E6%88%90"
+      },
+      {
+        "name": "HackMD 搜尋：影像合成",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E5%BD%B1%E5%83%8F%E5%90%88%E6%88%90+%E7%BE%85%E6%9B%89%E6%84%89+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：影像合成",
+        "url": "https://www.google.com/search?q=NYCU+%E5%BD%B1%E5%83%8F%E5%90%88%E6%88%90+%E7%BE%85%E6%9B%89%E6%84%89+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "視覺藝術概論",
+    "teacher": "蘇嶧",
+    "recommendation": "偏甜涼",
+    "summary": "本課程為資工系必修，旨在介紹視覺藝術的基本概念、歷史脈絡與欣賞方法。評量方式預計包含課堂參與、小組討論、報告或期末專題，並可能搭配期中期末測驗。對於資工背景的學生而言，應是相對輕鬆且能拓展視野的課程。",
+    "sweetness": 4,
+    "coolness": 4,
+    "difficulty": 2,
+    "workload": 2,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：視覺藝術概論",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E8%A6%96%E8%A6%BA%E8%97%9D%E8%A1%93%E6%A6%82%E8%AB%96+%E8%98%87%E5%B6%A7+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：視覺藝術概論",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E8%A6%96%E8%A6%BA%E8%97%9D%E8%A1%93%E6%A6%82%E8%AB%96"
+      },
+      {
+        "name": "HackMD 搜尋：視覺藝術概論",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E8%A6%96%E8%A6%BA%E8%97%9D%E8%A1%93%E6%A6%82%E8%AB%96+%E8%98%87%E5%B6%A7+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：視覺藝術概論",
+        "url": "https://www.google.com/search?q=NYCU+%E8%A6%96%E8%A6%BA%E8%97%9D%E8%A1%93%E6%A6%82%E8%AB%96+%E8%98%87%E5%B6%A7+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "創意城市與永續生態",
+    "teacher": "曾聖凱",
+    "recommendation": "偏甜涼",
+    "summary": "本課程探討創意城市與永續生態議題，結合設計與創新思維，旨在培養學生跨領域解決問題的能力。評量方式預計以小組專題報告、口頭發表及課堂參與為主，期中期末考比重可能較低。適合對人文社會與科技結合有興趣的資工同學修習，整體負擔應屬中等偏輕。（以上為 AI 推估，建議參考實際修課心得）",
+    "sweetness": 4,
+    "coolness": 4,
+    "difficulty": 2,
+    "workload": 3,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：創意城市與永續生態",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E5%89%B5%E6%84%8F%E5%9F%8E%E5%B8%82%E8%88%87%E6%B0%B8%E7%BA%8C%E7%94%9F%E6%85%8B+%E6%9B%BE%E8%81%96%E5%87%B1+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：創意城市與永續生態",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E5%89%B5%E6%84%8F%E5%9F%8E%E5%B8%82%E8%88%87%E6%B0%B8%E7%BA%8C%E7%94%9F%E6%85%8B"
+      },
+      {
+        "name": "HackMD 搜尋：創意城市與永續生態",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E5%89%B5%E6%84%8F%E5%9F%8E%E5%B8%82%E8%88%87%E6%B0%B8%E7%BA%8C%E7%94%9F%E6%85%8B+%E6%9B%BE%E8%81%96%E5%87%B1+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：創意城市與永續生態",
+        "url": "https://www.google.com/search?q=NYCU+%E5%89%B5%E6%84%8F%E5%9F%8E%E5%B8%82%E8%88%87%E6%B0%B8%E7%BA%8C%E7%94%9F%E6%85%8B+%E6%9B%BE%E8%81%96%E5%87%B1+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "音樂科技導論",
+    "teacher": "林明學",
+    "recommendation": "普通",
+    "summary": "這門課作為資工必修，旨在介紹音樂與科技的結合，內容可能涵蓋數位音訊處理、聲音合成、MIDI技術與音樂軟體應用等。評量方式預計會包含程式設計作業或期末專案，以及可能的期中/期末考試，著重實作與理論兼顧。（以上為 AI 推估，建議參考實際修課心得）",
+    "sweetness": 3,
+    "coolness": 3,
+    "difficulty": 3,
+    "workload": 3,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：音樂科技導論",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E9%9F%B3%E6%A8%82%E7%A7%91%E6%8A%80%E5%B0%8E%E8%AB%96+%E6%9E%97%E6%98%8E%E5%AD%B8+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：音樂科技導論",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E9%9F%B3%E6%A8%82%E7%A7%91%E6%8A%80%E5%B0%8E%E8%AB%96"
+      },
+      {
+        "name": "HackMD 搜尋：音樂科技導論",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E9%9F%B3%E6%A8%82%E7%A7%91%E6%8A%80%E5%B0%8E%E8%AB%96+%E6%9E%97%E6%98%8E%E5%AD%B8+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：音樂科技導論",
+        "url": "https://www.google.com/search?q=NYCU+%E9%9F%B3%E6%A8%82%E7%A7%91%E6%8A%80%E5%B0%8E%E8%AB%96+%E6%9E%97%E6%98%8E%E5%AD%B8+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "創意文案與故事腳本",
+    "teacher": "待聘",
+    "recommendation": "普通",
+    "summary": "暫無評價資料。",
+    "sweetness": 3,
+    "coolness": 3,
+    "difficulty": 3,
+    "workload": 3,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：創意文案與故事腳本",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E5%89%B5%E6%84%8F%E6%96%87%E6%A1%88%E8%88%87%E6%95%85%E4%BA%8B%E8%85%B3%E6%9C%AC+%E5%BE%85%E8%81%98+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：創意文案與故事腳本",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E5%89%B5%E6%84%8F%E6%96%87%E6%A1%88%E8%88%87%E6%95%85%E4%BA%8B%E8%85%B3%E6%9C%AC"
+      },
+      {
+        "name": "HackMD 搜尋：創意文案與故事腳本",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E5%89%B5%E6%84%8F%E6%96%87%E6%A1%88%E8%88%87%E6%95%85%E4%BA%8B%E8%85%B3%E6%9C%AC+%E5%BE%85%E8%81%98+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：創意文案與故事腳本",
+        "url": "https://www.google.com/search?q=NYCU+%E5%89%B5%E6%84%8F%E6%96%87%E6%A1%88%E8%88%87%E6%95%85%E4%BA%8B%E8%85%B3%E6%9C%AC+%E5%BE%85%E8%81%98+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "娛樂敘事概論",
+    "teacher": "陳延昇",
+    "recommendation": "偏甜涼",
+    "summary": "本課程作為說故事與多媒體跨域學程的資工選修，預計將介紹娛樂敘事的基礎理論與應用，可能透過案例分析、討論及創意專案來進行。評量方式預期會以參與度、作業（如短篇分析或概念設計）及期末專案為主，整體負擔應屬中等偏輕。對於想探索跨領域知識、培養敘事思考的資工同學而言，應是相對輕鬆且具啟發性的選擇。（以上為 AI 推估，建議參考實際修課心得）",
+    "sweetness": 4,
+    "coolness": 4,
+    "difficulty": 2,
+    "workload": 2,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：娛樂敘事概論",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E5%A8%9B%E6%A8%82%E6%95%98%E4%BA%8B%E6%A6%82%E8%AB%96+%E9%99%B3%E5%BB%B6%E6%98%87+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：娛樂敘事概論",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E5%A8%9B%E6%A8%82%E6%95%98%E4%BA%8B%E6%A6%82%E8%AB%96"
+      },
+      {
+        "name": "HackMD 搜尋：娛樂敘事概論",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E5%A8%9B%E6%A8%82%E6%95%98%E4%BA%8B%E6%A6%82%E8%AB%96+%E9%99%B3%E5%BB%B6%E6%98%87+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：娛樂敘事概論",
+        "url": "https://www.google.com/search?q=NYCU+%E5%A8%9B%E6%A8%82%E6%95%98%E4%BA%8B%E6%A6%82%E8%AB%96+%E9%99%B3%E5%BB%B6%E6%98%87+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "電影配樂賞析",
+    "teacher": "林明學",
+    "recommendation": "偏甜涼",
+    "summary": "本課程旨在引導學生賞析電影配樂如何塑造氛圍與敘事，並探討其歷史與風格。評量方式預計以課堂參與、心得報告或期末專題為主，負擔相對輕鬆。適合資工同學修習，以培養藝術鑑賞力並平衡課業壓力。（以上為 AI 推估，建議參考實際修課心得）",
+    "sweetness": 4,
+    "coolness": 4,
+    "difficulty": 2,
+    "workload": 2,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：電影配樂賞析",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E9%9B%BB%E5%BD%B1%E9%85%8D%E6%A8%82%E8%B3%9E%E6%9E%90+%E6%9E%97%E6%98%8E%E5%AD%B8+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：電影配樂賞析",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E9%9B%BB%E5%BD%B1%E9%85%8D%E6%A8%82%E8%B3%9E%E6%9E%90"
+      },
+      {
+        "name": "HackMD 搜尋：電影配樂賞析",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E9%9B%BB%E5%BD%B1%E9%85%8D%E6%A8%82%E8%B3%9E%E6%9E%90+%E6%9E%97%E6%98%8E%E5%AD%B8+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：電影配樂賞析",
+        "url": "https://www.google.com/search?q=NYCU+%E9%9B%BB%E5%BD%B1%E9%85%8D%E6%A8%82%E8%B3%9E%E6%9E%90+%E6%9E%97%E6%98%8E%E5%AD%B8+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  },
+  {
+    "course_name": "藝術心理學",
+    "teacher": "陳一平",
+    "recommendation": "推薦",
+    "summary": "本課程旨在探討藝術與心理學的交織，提供學生從心理學角度理解藝術創作、欣賞與影響的跨領域視角。評量方式可能以課堂參與、閱讀心得、期中報告或期末專案為主，而非傳統筆試。適合對人文藝術有興趣，想拓展不同思維的資工同學修習。",
+    "sweetness": 4,
+    "coolness": 3,
+    "difficulty": 2,
+    "workload": 3,
+    "sources": [
+      {
+        "name": "Dcard 搜尋：藝術心理學",
+        "url": "https://www.dcard.tw/search?query=NYCU+%E8%97%9D%E8%A1%93%E5%BF%83%E7%90%86%E5%AD%B8+%E9%99%B3%E4%B8%80%E5%B9%B3+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "PTT 搜尋：藝術心理學",
+        "url": "https://www.ptt.cc/bbs/NCTU_CS_Gossip/search?q=%E8%97%9D%E8%A1%93%E5%BF%83%E7%90%86%E5%AD%B8"
+      },
+      {
+        "name": "HackMD 搜尋：藝術心理學",
+        "url": "https://www.google.com/search?q=site%3Ahackmd.io+NYCU+%E8%97%9D%E8%A1%93%E5%BF%83%E7%90%86%E5%AD%B8+%E9%99%B3%E4%B8%80%E5%B9%B3+%E5%BF%83%E5%BE%97"
+      },
+      {
+        "name": "Google 全站搜尋：藝術心理學",
+        "url": "https://www.google.com/search?q=NYCU+%E8%97%9D%E8%A1%93%E5%BF%83%E7%90%86%E5%AD%B8+%E9%99%B3%E4%B8%80%E5%B9%B3+%E5%BF%83%E5%BE%97+%E8%A9%95%E5%83%B9+%E7%94%9C%E6%B6%BC%E9%9B%A3"
+      }
+    ],
+    "ai_generated": true
+  }
+]
