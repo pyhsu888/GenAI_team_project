@@ -207,7 +207,7 @@ async function sendChatMessage() {
 
 // ── Gemini ────────────────────────────────────────────────────────────
 
-const DEFAULT_API_KEY = "AQ.Ab8RN6KUiQMAJpIleU9DyjIZztoWUWiH4qTWLC_zirUFF1K9yw";
+const DEFAULT_API_KEY = "";
 
 async function callGemini(prompt, apiKey, retries = 2) {
   const key = apiKey || document.querySelector("#geminiApiKey").value.trim() || DEFAULT_API_KEY;

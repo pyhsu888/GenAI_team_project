@@ -16,7 +16,7 @@ from urllib.request import Request, urlopen
 from urllib.error import URLError, HTTPError
 
 ROOT = Path(__file__).resolve().parent
-DEFAULT_KEY = "AQ.Ab8RN6KUiQMAJpIleU9DyjIZztoWUWiH4qTWLC_zirUFF1K9yw"
+DEFAULT_KEY = ""
 NYCU_BASE = "https://timetable.nycu.edu.tw"
 
 # ── NYCU 課綱 API ──────────────────────────────────────────────────────

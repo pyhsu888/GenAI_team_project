@@ -14,7 +14,7 @@ from urllib.parse import quote_plus, urlencode
 from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parent
-DEFAULT_KEY = "AQ.Ab8RN6KUiQMAJpIleU9DyjIZztoWUWiH4qTWLC_zirUFF1K9yw"
+DEFAULT_KEY = ""
 
 # ── 搜尋連結產生器 ─────────────────────────────────────────────────────
 
